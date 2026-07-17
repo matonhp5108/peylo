@@ -63,19 +63,22 @@ export function AppShell() {
     return () => subscription.unsubscribe();
   }, [refreshProfile]);
 
-  async function handleGetStarted() {
-    if (!isSupabaseConfigured()) return;
+  async function handleGetStarted(email: string) {
+    if (!isSupabaseConfigured()) {
+      return { error: "Sign-in is temporarily unavailable." };
+    }
     setAuthLoading(true);
     const supabase = getSupabaseBrowserClient();
     const authOrigin =
       process.env.NODE_ENV === "development"
         ? window.location.origin
         : process.env.NEXT_PUBLIC_APP_URL ?? window.location.origin;
-    const { error } = await supabase!.auth.signInWithOAuth({
-      provider: "google",
-      options: { redirectTo: `${authOrigin}/auth/callback` },
+    const { error } = await supabase!.auth.signInWithOtp({
+      email,
+      options: { emailRedirectTo: `${authOrigin}/auth/callback` },
     });
-    if (error) setAuthLoading(false);
+    setAuthLoading(false);
+    return error ? { error: error.message } : {};
   }
 
   async function handleOnboardingComplete() {

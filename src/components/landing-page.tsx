@@ -22,11 +22,11 @@ import {
 } from "@/components/peylo-icons";
 import Image from "next/image";
 import Link from "next/link";
-import { useState, type CSSProperties } from "react";
+import { useState, type CSSProperties, type FormEvent } from "react";
 import { isSupabaseConfigured } from "@/lib/supabase/client";
 
 type LandingPageProps = {
-  onGetStarted: () => void | Promise<void>;
+  onGetStarted: (email: string) => Promise<{ error?: string }>;
   loading?: boolean;
 };
 
@@ -148,6 +148,10 @@ const floatingGains: FloatingGain[] = [
 export function LandingPage({ onGetStarted, loading }: LandingPageProps) {
   const configured = isSupabaseConfigured();
   const [pendingCta, setPendingCta] = useState<AuthCta | null>(null);
+  const [authOpen, setAuthOpen] = useState(false);
+  const [authEmail, setAuthEmail] = useState("");
+  const [authError, setAuthError] = useState<string | null>(null);
+  const [authSent, setAuthSent] = useState(false);
   const landingStyle = {
     "--landing-brand-stroke": "#6f9f50",
     "--landing-brand-shadow": "#c7df9a",
@@ -168,7 +172,20 @@ export function LandingPage({ onGetStarted, loading }: LandingPageProps) {
 
   function handleGetStarted(cta: AuthCta) {
     setPendingCta(cta);
-    void onGetStarted();
+    setAuthError(null);
+    setAuthSent(false);
+    setAuthOpen(true);
+  }
+
+  async function handleAuthSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setAuthError(null);
+    const result = await onGetStarted(authEmail.trim());
+    if (result.error) {
+      setAuthError(result.error);
+      return;
+    }
+    setAuthSent(true);
   }
 
   return (
@@ -584,6 +601,76 @@ export function LandingPage({ onGetStarted, loading }: LandingPageProps) {
           </div>
         </footer>
       </div>
+
+      {authOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 px-5 py-10"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="auth-title"
+          onMouseDown={(event) => {
+            if (event.target === event.currentTarget && !loading) setAuthOpen(false);
+          }}
+        >
+          <div className="w-full max-w-md rounded-[28px] border-2 border-[var(--landing-card-stroke)] bg-white p-6 shadow-[0_8px_0_var(--landing-card-shadow)] sm:p-8">
+            <div className="flex items-start justify-between gap-4">
+              <div>
+                <p className="text-sm font-black text-[#4f8a32]">Free access</p>
+                <h2 id="auth-title" className="mt-1 text-3xl font-black text-[#151814]">
+                  {authSent ? "Check your inbox" : "Sign in to Peylo"}
+                </h2>
+              </div>
+              <button
+                type="button"
+                onClick={() => setAuthOpen(false)}
+                disabled={loading}
+                className="focus-ring flex size-10 shrink-0 items-center justify-center rounded-full border-2 border-[var(--landing-pill-stroke)] text-2xl font-bold text-[#4f5949] disabled:opacity-50"
+                aria-label="Close sign-in"
+              >
+                ×
+              </button>
+            </div>
+
+            {authSent ? (
+              <p className="mt-5 font-semibold leading-7 text-[#4f5949]">
+                We sent a secure sign-in link to <strong>{authEmail}</strong>.
+                Open it on this device to continue.
+              </p>
+            ) : (
+              <form className="mt-6" onSubmit={handleAuthSubmit}>
+                <label htmlFor="auth-email" className="text-sm font-black text-[#151814]">
+                  Email address
+                </label>
+                <input
+                  id="auth-email"
+                  type="email"
+                  required
+                  autoComplete="email"
+                  autoFocus
+                  value={authEmail}
+                  onChange={(event) => setAuthEmail(event.target.value)}
+                  placeholder="you@example.com"
+                  className="focus-ring mt-2 h-13 w-full rounded-2xl border-2 border-[var(--landing-pill-stroke)] bg-[#fffdf6] px-4 font-semibold text-[#151814] placeholder:text-[#8a9384]"
+                />
+                {authError && (
+                  <p className="mt-3 text-sm font-bold text-[#b64f5b]">{authError}</p>
+                )}
+                <button
+                  type="submit"
+                  disabled={loading || !authEmail.trim()}
+                  className="focus-ring mt-5 inline-flex h-13 w-full items-center justify-center rounded-full border-2 border-[var(--landing-button-stroke)] bg-[#4f8a32] px-6 font-black text-white shadow-[0_5px_0_var(--landing-button-shadow)] disabled:cursor-not-allowed disabled:opacity-60"
+                >
+                  {loading ? "Sending link..." : "Email me a sign-in link"}
+                </button>
+                <p className="mt-4 text-center text-xs font-semibold leading-5 text-[#646d5e]">
+                  No password needed. The same link creates your free account if
+                  you are new.
+                </p>
+              </form>
+            )}
+          </div>
+        </div>
+      )}
     </main>
   );
 }

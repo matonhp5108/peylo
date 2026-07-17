@@ -46,9 +46,9 @@ learning data remain intact:
 7. In **Authentication > URL Configuration**, use your deployed site as the Site
    URL and add both `http://localhost:3000/auth/callback` and
    `https://YOUR_DEPLOYED_DOMAIN/auth/callback` to Redirect URLs.
-8. In **Authentication > Sign In / Providers > Google**, enable Google and add the
-   client ID and client secret from Google Cloud. Add the Supabase callback URL
-   displayed on that page to the Google OAuth client's authorized redirect URIs.
+8. Peylo uses Supabase email magic links, so no external OAuth client secret is
+   required. The production and localhost callback URLs are tracked in
+   `supabase/config.toml`; run `supabase config push` after linking a new project.
 9. For a brand-new empty project only, run `supabase/schema.sql` in the SQL Editor,
    then configure the service-role and Gemini variables and run the curriculum and
    question import commands below.
