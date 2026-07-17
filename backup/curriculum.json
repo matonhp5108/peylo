@@ -1,0 +1,4266 @@
+{
+  "units": [
+    {
+      "id": "foundations",
+      "category": "Foundations",
+      "title": "Financial Foundations",
+      "description": "Core vocabulary and mental models for money, value, and basic arithmetic of finance.",
+      "position": 1,
+      "difficulty": 1,
+      "concepts": [
+        {
+          "id": "what-is-money",
+          "title": "What Is Money",
+          "difficulty": 1,
+          "prerequisites": [],
+          "tags": [
+            "basics",
+            "money"
+          ],
+          "position": 0
+        },
+        {
+          "id": "functions-of-money",
+          "title": "Functions of Money",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-money"
+          ],
+          "tags": [
+            "basics",
+            "money"
+          ],
+          "position": 1
+        },
+        {
+          "id": "barter-vs-currency",
+          "title": "Barter vs Currency",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-money"
+          ],
+          "tags": [
+            "basics",
+            "money",
+            "history"
+          ],
+          "position": 2
+        },
+        {
+          "id": "medium-of-exchange",
+          "title": "Medium of Exchange",
+          "difficulty": 1,
+          "prerequisites": [
+            "functions-of-money"
+          ],
+          "tags": [
+            "basics",
+            "money"
+          ],
+          "position": 3
+        },
+        {
+          "id": "store-of-value",
+          "title": "Store of Value",
+          "difficulty": 1,
+          "prerequisites": [
+            "functions-of-money"
+          ],
+          "tags": [
+            "basics",
+            "money"
+          ],
+          "position": 4
+        },
+        {
+          "id": "unit-of-account",
+          "title": "Unit of Account",
+          "difficulty": 1,
+          "prerequisites": [
+            "functions-of-money"
+          ],
+          "tags": [
+            "basics",
+            "money"
+          ],
+          "position": 5
+        },
+        {
+          "id": "income-vs-wealth",
+          "title": "Income vs Wealth",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-money"
+          ],
+          "tags": [
+            "basics",
+            "wealth"
+          ],
+          "position": 6
+        },
+        {
+          "id": "assets-vs-liabilities",
+          "title": "Assets vs Liabilities",
+          "difficulty": 1,
+          "prerequisites": [
+            "income-vs-wealth"
+          ],
+          "tags": [
+            "basics",
+            "balance-sheet"
+          ],
+          "position": 7
+        },
+        {
+          "id": "net-worth",
+          "title": "Net Worth",
+          "difficulty": 1,
+          "prerequisites": [
+            "assets-vs-liabilities"
+          ],
+          "tags": [
+            "basics",
+            "balance-sheet"
+          ],
+          "position": 8
+        },
+        {
+          "id": "cash-flow-basics",
+          "title": "Cash Flow Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "income-vs-wealth"
+          ],
+          "tags": [
+            "basics",
+            "cash-flow"
+          ],
+          "position": 9
+        },
+        {
+          "id": "fixed-vs-variable-costs",
+          "title": "Fixed vs Variable Costs",
+          "difficulty": 1,
+          "prerequisites": [
+            "cash-flow-basics"
+          ],
+          "tags": [
+            "basics",
+            "budgeting"
+          ],
+          "position": 10
+        },
+        {
+          "id": "nominal-vs-real-values",
+          "title": "Nominal vs Real Values",
+          "difficulty": 2,
+          "prerequisites": [
+            "unit-of-account"
+          ],
+          "tags": [
+            "basics",
+            "inflation"
+          ],
+          "position": 11
+        },
+        {
+          "id": "inflation-basics",
+          "title": "Inflation Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "nominal-vs-real-values"
+          ],
+          "tags": [
+            "basics",
+            "inflation",
+            "economics"
+          ],
+          "position": 12
+        },
+        {
+          "id": "deflation-basics",
+          "title": "Deflation Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "inflation-basics"
+          ],
+          "tags": [
+            "basics",
+            "inflation",
+            "economics"
+          ],
+          "position": 13
+        },
+        {
+          "id": "purchasing-power",
+          "title": "Purchasing Power",
+          "difficulty": 2,
+          "prerequisites": [
+            "inflation-basics"
+          ],
+          "tags": [
+            "basics",
+            "inflation"
+          ],
+          "position": 14
+        },
+        {
+          "id": "time-value-of-money",
+          "title": "Time Value of Money",
+          "difficulty": 2,
+          "prerequisites": [
+            "purchasing-power"
+          ],
+          "tags": [
+            "basics",
+            "tvm"
+          ],
+          "position": 15
+        },
+        {
+          "id": "present-value",
+          "title": "Present Value",
+          "difficulty": 2,
+          "prerequisites": [
+            "time-value-of-money"
+          ],
+          "tags": [
+            "tvm",
+            "valuation"
+          ],
+          "position": 16
+        },
+        {
+          "id": "future-value",
+          "title": "Future Value",
+          "difficulty": 2,
+          "prerequisites": [
+            "time-value-of-money"
+          ],
+          "tags": [
+            "tvm",
+            "valuation"
+          ],
+          "position": 17
+        },
+        {
+          "id": "simple-interest",
+          "title": "Simple Interest",
+          "difficulty": 1,
+          "prerequisites": [
+            "time-value-of-money"
+          ],
+          "tags": [
+            "interest",
+            "tvm"
+          ],
+          "position": 18
+        },
+        {
+          "id": "compound-interest",
+          "title": "Compound Interest",
+          "difficulty": 2,
+          "prerequisites": [
+            "simple-interest"
+          ],
+          "tags": [
+            "interest",
+            "tvm"
+          ],
+          "position": 19
+        },
+        {
+          "id": "compounding-frequency",
+          "title": "Compounding Frequency",
+          "difficulty": 2,
+          "prerequisites": [
+            "compound-interest"
+          ],
+          "tags": [
+            "interest",
+            "tvm"
+          ],
+          "position": 20
+        },
+        {
+          "id": "rule-of-72",
+          "title": "Rule of 72",
+          "difficulty": 1,
+          "prerequisites": [
+            "compound-interest"
+          ],
+          "tags": [
+            "interest",
+            "tvm",
+            "rules-of-thumb"
+          ],
+          "position": 21
+        },
+        {
+          "id": "opportunity-cost",
+          "title": "Opportunity Cost",
+          "difficulty": 2,
+          "prerequisites": [
+            "present-value"
+          ],
+          "tags": [
+            "basics",
+            "decision-making"
+          ],
+          "position": 22
+        },
+        {
+          "id": "sunk-cost",
+          "title": "Sunk Cost",
+          "difficulty": 2,
+          "prerequisites": [
+            "opportunity-cost"
+          ],
+          "tags": [
+            "basics",
+            "decision-making"
+          ],
+          "position": 23
+        },
+        {
+          "id": "marginal-utility",
+          "title": "Marginal Utility",
+          "difficulty": 2,
+          "prerequisites": [
+            "opportunity-cost"
+          ],
+          "tags": [
+            "basics",
+            "economics"
+          ],
+          "position": 24
+        },
+        {
+          "id": "risk-vs-uncertainty",
+          "title": "Risk vs Uncertainty",
+          "difficulty": 2,
+          "prerequisites": [
+            "marginal-utility"
+          ],
+          "tags": [
+            "basics",
+            "risk"
+          ],
+          "position": 25
+        },
+        {
+          "id": "risk-return-tradeoff",
+          "title": "Risk-Return Tradeoff",
+          "difficulty": 2,
+          "prerequisites": [
+            "risk-vs-uncertainty"
+          ],
+          "tags": [
+            "risk",
+            "investing"
+          ],
+          "position": 26
+        },
+        {
+          "id": "diversification-intro",
+          "title": "Diversification (Intro)",
+          "difficulty": 2,
+          "prerequisites": [
+            "risk-return-tradeoff"
+          ],
+          "tags": [
+            "risk",
+            "investing"
+          ],
+          "position": 27
+        },
+        {
+          "id": "liquidity-basics",
+          "title": "Liquidity Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "assets-vs-liabilities"
+          ],
+          "tags": [
+            "basics",
+            "liquidity"
+          ],
+          "position": 28
+        },
+        {
+          "id": "financial-statements-intro",
+          "title": "Financial Statements (Intro)",
+          "difficulty": 2,
+          "prerequisites": [
+            "assets-vs-liabilities"
+          ],
+          "tags": [
+            "basics",
+            "accounting"
+          ],
+          "position": 29
+        },
+        {
+          "id": "balance-sheet-basics",
+          "title": "Balance Sheet Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "financial-statements-intro"
+          ],
+          "tags": [
+            "accounting",
+            "balance-sheet"
+          ],
+          "position": 30
+        },
+        {
+          "id": "income-statement-basics",
+          "title": "Income Statement Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "financial-statements-intro"
+          ],
+          "tags": [
+            "accounting",
+            "income-statement"
+          ],
+          "position": 31
+        },
+        {
+          "id": "cash-flow-statement-basics",
+          "title": "Cash Flow Statement Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "financial-statements-intro"
+          ],
+          "tags": [
+            "accounting",
+            "cash-flow"
+          ],
+          "position": 32
+        },
+        {
+          "id": "financial-goals-setting",
+          "title": "Setting Financial Goals",
+          "difficulty": 1,
+          "prerequisites": [
+            "net-worth"
+          ],
+          "tags": [
+            "basics",
+            "planning"
+          ],
+          "position": 33
+        },
+        {
+          "id": "emergency-fund-basics",
+          "title": "Emergency Fund Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "financial-goals-setting"
+          ],
+          "tags": [
+            "basics",
+            "saving",
+            "planning"
+          ],
+          "position": 34
+        },
+        {
+          "id": "budgeting-basics",
+          "title": "Budgeting Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "fixed-vs-variable-costs"
+          ],
+          "tags": [
+            "basics",
+            "budgeting"
+          ],
+          "position": 35
+        },
+        {
+          "id": "needs-vs-wants",
+          "title": "Needs vs Wants",
+          "difficulty": 1,
+          "prerequisites": [
+            "budgeting-basics"
+          ],
+          "tags": [
+            "basics",
+            "budgeting"
+          ],
+          "position": 36
+        },
+        {
+          "id": "saving-vs-investing",
+          "title": "Saving vs Investing",
+          "difficulty": 1,
+          "prerequisites": [
+            "emergency-fund-basics"
+          ],
+          "tags": [
+            "basics",
+            "saving",
+            "investing"
+          ],
+          "position": 37
+        },
+        {
+          "id": "financial-institutions-overview",
+          "title": "Financial Institutions Overview",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-money"
+          ],
+          "tags": [
+            "basics",
+            "institutions"
+          ],
+          "position": 38
+        },
+        {
+          "id": "central-banks-intro",
+          "title": "Central Banks (Intro)",
+          "difficulty": 2,
+          "prerequisites": [
+            "financial-institutions-overview"
+          ],
+          "tags": [
+            "basics",
+            "institutions",
+            "economics"
+          ],
+          "position": 39
+        }
+      ]
+    },
+    {
+      "id": "credit-and-debt",
+      "category": "Credit & Debt",
+      "title": "Credit and Debt",
+      "description": "Borrowing mechanics, credit scoring, debt instruments, and responsible debt management.",
+      "position": 2,
+      "difficulty": 1,
+      "concepts": [
+        {
+          "id": "what-is-debt",
+          "title": "What Is Debt",
+          "difficulty": 1,
+          "prerequisites": [
+            "assets-vs-liabilities"
+          ],
+          "tags": [
+            "debt",
+            "basics"
+          ],
+          "position": 40
+        },
+        {
+          "id": "creditor-vs-debtor",
+          "title": "Creditor vs Debtor",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-debt"
+          ],
+          "tags": [
+            "debt",
+            "basics"
+          ],
+          "position": 41
+        },
+        {
+          "id": "principal-and-interest",
+          "title": "Principal and Interest",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-debt"
+          ],
+          "tags": [
+            "debt",
+            "interest"
+          ],
+          "position": 42
+        },
+        {
+          "id": "apr-basics",
+          "title": "APR Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "principal-and-interest"
+          ],
+          "tags": [
+            "debt",
+            "interest",
+            "rates"
+          ],
+          "position": 43
+        },
+        {
+          "id": "apr-vs-apy",
+          "title": "APR vs APY",
+          "difficulty": 2,
+          "prerequisites": [
+            "apr-basics"
+          ],
+          "tags": [
+            "debt",
+            "interest",
+            "rates"
+          ],
+          "position": 44
+        },
+        {
+          "id": "amortization-basics",
+          "title": "Amortization Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "principal-and-interest"
+          ],
+          "tags": [
+            "debt",
+            "loans"
+          ],
+          "position": 45
+        },
+        {
+          "id": "amortization-schedules",
+          "title": "Amortization Schedules",
+          "difficulty": 3,
+          "prerequisites": [
+            "amortization-basics"
+          ],
+          "tags": [
+            "debt",
+            "loans"
+          ],
+          "position": 46
+        },
+        {
+          "id": "secured-vs-unsecured-debt",
+          "title": "Secured vs Unsecured Debt",
+          "difficulty": 2,
+          "prerequisites": [
+            "what-is-debt"
+          ],
+          "tags": [
+            "debt",
+            "loans"
+          ],
+          "position": 47
+        },
+        {
+          "id": "collateral-basics",
+          "title": "Collateral Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "secured-vs-unsecured-debt"
+          ],
+          "tags": [
+            "debt",
+            "loans"
+          ],
+          "position": 48
+        },
+        {
+          "id": "credit-score-basics",
+          "title": "Credit Score Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "creditor-vs-debtor"
+          ],
+          "tags": [
+            "credit",
+            "basics"
+          ],
+          "position": 49
+        },
+        {
+          "id": "credit-report-components",
+          "title": "Credit Report Components",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-score-basics"
+          ],
+          "tags": [
+            "credit"
+          ],
+          "position": 50
+        },
+        {
+          "id": "factors-affecting-credit-score",
+          "title": "Factors Affecting Credit Score",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-report-components"
+          ],
+          "tags": [
+            "credit"
+          ],
+          "position": 51
+        },
+        {
+          "id": "credit-utilization",
+          "title": "Credit Utilization",
+          "difficulty": 2,
+          "prerequisites": [
+            "factors-affecting-credit-score"
+          ],
+          "tags": [
+            "credit"
+          ],
+          "position": 52
+        },
+        {
+          "id": "credit-inquiries",
+          "title": "Credit Inquiries (Hard vs Soft)",
+          "difficulty": 2,
+          "prerequisites": [
+            "factors-affecting-credit-score"
+          ],
+          "tags": [
+            "credit"
+          ],
+          "position": 53
+        },
+        {
+          "id": "credit-cards-basics",
+          "title": "Credit Cards Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "secured-vs-unsecured-debt"
+          ],
+          "tags": [
+            "credit",
+            "cards"
+          ],
+          "position": 54
+        },
+        {
+          "id": "credit-card-grace-period",
+          "title": "Credit Card Grace Period",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-cards-basics"
+          ],
+          "tags": [
+            "credit",
+            "cards"
+          ],
+          "position": 55
+        },
+        {
+          "id": "minimum-payments",
+          "title": "Minimum Payments",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-cards-basics"
+          ],
+          "tags": [
+            "credit",
+            "cards",
+            "debt"
+          ],
+          "position": 56
+        },
+        {
+          "id": "revolving-vs-installment-credit",
+          "title": "Revolving vs Installment Credit",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-cards-basics"
+          ],
+          "tags": [
+            "credit",
+            "loans"
+          ],
+          "position": 57
+        },
+        {
+          "id": "personal-loans-basics",
+          "title": "Personal Loans Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "revolving-vs-installment-credit"
+          ],
+          "tags": [
+            "loans",
+            "debt"
+          ],
+          "position": 58
+        },
+        {
+          "id": "student-loans-basics",
+          "title": "Student Loans Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "personal-loans-basics"
+          ],
+          "tags": [
+            "loans",
+            "debt",
+            "education"
+          ],
+          "position": 59
+        },
+        {
+          "id": "auto-loans-basics",
+          "title": "Auto Loans Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "personal-loans-basics"
+          ],
+          "tags": [
+            "loans",
+            "debt"
+          ],
+          "position": 60
+        },
+        {
+          "id": "mortgages-intro",
+          "title": "Mortgages (Intro)",
+          "difficulty": 2,
+          "prerequisites": [
+            "secured-vs-unsecured-debt"
+          ],
+          "tags": [
+            "loans",
+            "debt",
+            "real-estate"
+          ],
+          "position": 61
+        },
+        {
+          "id": "fixed-vs-adjustable-rate",
+          "title": "Fixed vs Adjustable Rate Loans",
+          "difficulty": 2,
+          "prerequisites": [
+            "mortgages-intro"
+          ],
+          "tags": [
+            "loans",
+            "rates"
+          ],
+          "position": 62
+        },
+        {
+          "id": "debt-to-income-ratio",
+          "title": "Debt-to-Income Ratio",
+          "difficulty": 2,
+          "prerequisites": [
+            "amortization-basics"
+          ],
+          "tags": [
+            "debt",
+            "ratios"
+          ],
+          "position": 63
+        },
+        {
+          "id": "good-debt-vs-bad-debt",
+          "title": "Good Debt vs Bad Debt",
+          "difficulty": 2,
+          "prerequisites": [
+            "debt-to-income-ratio"
+          ],
+          "tags": [
+            "debt",
+            "basics"
+          ],
+          "position": 64
+        },
+        {
+          "id": "debt-snowball-method",
+          "title": "Debt Snowball Method",
+          "difficulty": 2,
+          "prerequisites": [
+            "good-debt-vs-bad-debt"
+          ],
+          "tags": [
+            "debt",
+            "strategy"
+          ],
+          "position": 65
+        },
+        {
+          "id": "debt-avalanche-method",
+          "title": "Debt Avalanche Method",
+          "difficulty": 2,
+          "prerequisites": [
+            "good-debt-vs-bad-debt"
+          ],
+          "tags": [
+            "debt",
+            "strategy"
+          ],
+          "position": 66
+        },
+        {
+          "id": "debt-consolidation",
+          "title": "Debt Consolidation",
+          "difficulty": 3,
+          "prerequisites": [
+            "debt-avalanche-method"
+          ],
+          "tags": [
+            "debt",
+            "strategy"
+          ],
+          "position": 67
+        },
+        {
+          "id": "refinancing-basics",
+          "title": "Refinancing Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "fixed-vs-adjustable-rate"
+          ],
+          "tags": [
+            "loans",
+            "strategy"
+          ],
+          "position": 68
+        },
+        {
+          "id": "default-and-delinquency",
+          "title": "Default and Delinquency",
+          "difficulty": 2,
+          "prerequisites": [
+            "minimum-payments"
+          ],
+          "tags": [
+            "debt",
+            "risk"
+          ],
+          "position": 69
+        },
+        {
+          "id": "bankruptcy-basics",
+          "title": "Bankruptcy Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "default-and-delinquency"
+          ],
+          "tags": [
+            "debt",
+            "risk",
+            "legal"
+          ],
+          "position": 70
+        },
+        {
+          "id": "co-signing-risks",
+          "title": "Co-signing Risks",
+          "difficulty": 2,
+          "prerequisites": [
+            "default-and-delinquency"
+          ],
+          "tags": [
+            "debt",
+            "risk"
+          ],
+          "position": 71
+        },
+        {
+          "id": "predatory-lending",
+          "title": "Predatory Lending",
+          "difficulty": 2,
+          "prerequisites": [
+            "apr-vs-apy"
+          ],
+          "tags": [
+            "debt",
+            "risk",
+            "consumer-protection"
+          ],
+          "position": 72
+        },
+        {
+          "id": "payday-loans",
+          "title": "Payday Loans",
+          "difficulty": 2,
+          "prerequisites": [
+            "predatory-lending"
+          ],
+          "tags": [
+            "debt",
+            "risk"
+          ],
+          "position": 73
+        },
+        {
+          "id": "debt-collection-process",
+          "title": "Debt Collection Process",
+          "difficulty": 2,
+          "prerequisites": [
+            "default-and-delinquency"
+          ],
+          "tags": [
+            "debt",
+            "legal"
+          ],
+          "position": 74
+        },
+        {
+          "id": "interest-rate-risk-debt",
+          "title": "Interest Rate Risk for Borrowers",
+          "difficulty": 3,
+          "prerequisites": [
+            "fixed-vs-adjustable-rate"
+          ],
+          "tags": [
+            "debt",
+            "rates",
+            "risk"
+          ],
+          "position": 75
+        },
+        {
+          "id": "credit-building-strategies",
+          "title": "Credit Building Strategies",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-utilization"
+          ],
+          "tags": [
+            "credit",
+            "strategy"
+          ],
+          "position": 76
+        },
+        {
+          "id": "secured-credit-cards",
+          "title": "Secured Credit Cards",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-building-strategies"
+          ],
+          "tags": [
+            "credit",
+            "cards"
+          ],
+          "position": 77
+        }
+      ]
+    },
+    {
+      "id": "personal-finance",
+      "category": "Personal Finance",
+      "title": "Personal Finance Management",
+      "description": "Practical money management: budgeting systems, saving strategies, taxes, insurance, and planning.",
+      "position": 3,
+      "difficulty": 1,
+      "concepts": [
+        {
+          "id": "zero-based-budgeting",
+          "title": "Zero-Based Budgeting",
+          "difficulty": 2,
+          "prerequisites": [
+            "budgeting-basics"
+          ],
+          "tags": [
+            "budgeting",
+            "strategy"
+          ],
+          "position": 78
+        },
+        {
+          "id": "50-30-20-rule",
+          "title": "50/30/20 Rule",
+          "difficulty": 1,
+          "prerequisites": [
+            "budgeting-basics"
+          ],
+          "tags": [
+            "budgeting",
+            "rules-of-thumb"
+          ],
+          "position": 79
+        },
+        {
+          "id": "envelope-system",
+          "title": "Envelope System",
+          "difficulty": 1,
+          "prerequisites": [
+            "budgeting-basics"
+          ],
+          "tags": [
+            "budgeting",
+            "strategy"
+          ],
+          "position": 80
+        },
+        {
+          "id": "tracking-expenses",
+          "title": "Tracking Expenses",
+          "difficulty": 1,
+          "prerequisites": [
+            "needs-vs-wants"
+          ],
+          "tags": [
+            "budgeting"
+          ],
+          "position": 81
+        },
+        {
+          "id": "automating-savings",
+          "title": "Automating Savings",
+          "difficulty": 2,
+          "prerequisites": [
+            "saving-vs-investing"
+          ],
+          "tags": [
+            "saving",
+            "strategy"
+          ],
+          "position": 82
+        },
+        {
+          "id": "high-yield-savings-accounts",
+          "title": "High-Yield Savings Accounts",
+          "difficulty": 2,
+          "prerequisites": [
+            "automating-savings"
+          ],
+          "tags": [
+            "saving",
+            "banking"
+          ],
+          "position": 83
+        },
+        {
+          "id": "checking-vs-savings-accounts",
+          "title": "Checking vs Savings Accounts",
+          "difficulty": 1,
+          "prerequisites": [
+            "financial-institutions-overview"
+          ],
+          "tags": [
+            "banking",
+            "basics"
+          ],
+          "position": 84
+        },
+        {
+          "id": "certificates-of-deposit",
+          "title": "Certificates of Deposit",
+          "difficulty": 2,
+          "prerequisites": [
+            "high-yield-savings-accounts"
+          ],
+          "tags": [
+            "saving",
+            "banking"
+          ],
+          "position": 85
+        },
+        {
+          "id": "money-market-accounts",
+          "title": "Money Market Accounts",
+          "difficulty": 2,
+          "prerequisites": [
+            "certificates-of-deposit"
+          ],
+          "tags": [
+            "saving",
+            "banking"
+          ],
+          "position": 86
+        },
+        {
+          "id": "emergency-fund-sizing",
+          "title": "Emergency Fund Sizing",
+          "difficulty": 2,
+          "prerequisites": [
+            "emergency-fund-basics"
+          ],
+          "tags": [
+            "saving",
+            "planning"
+          ],
+          "position": 87
+        },
+        {
+          "id": "sinking-funds",
+          "title": "Sinking Funds",
+          "difficulty": 2,
+          "prerequisites": [
+            "emergency-fund-sizing"
+          ],
+          "tags": [
+            "saving",
+            "planning"
+          ],
+          "position": 88
+        },
+        {
+          "id": "paycheck-anatomy",
+          "title": "Paycheck Anatomy",
+          "difficulty": 1,
+          "prerequisites": [
+            "income-vs-wealth"
+          ],
+          "tags": [
+            "income",
+            "taxes"
+          ],
+          "position": 89
+        },
+        {
+          "id": "gross-vs-net-income",
+          "title": "Gross vs Net Income",
+          "difficulty": 1,
+          "prerequisites": [
+            "paycheck-anatomy"
+          ],
+          "tags": [
+            "income",
+            "taxes"
+          ],
+          "position": 90
+        },
+        {
+          "id": "income-tax-basics",
+          "title": "Income Tax Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "gross-vs-net-income"
+          ],
+          "tags": [
+            "taxes"
+          ],
+          "position": 91
+        },
+        {
+          "id": "progressive-tax-brackets",
+          "title": "Progressive Tax Brackets",
+          "difficulty": 2,
+          "prerequisites": [
+            "income-tax-basics"
+          ],
+          "tags": [
+            "taxes"
+          ],
+          "position": 92
+        },
+        {
+          "id": "marginal-vs-effective-tax-rate",
+          "title": "Marginal vs Effective Tax Rate",
+          "difficulty": 2,
+          "prerequisites": [
+            "progressive-tax-brackets"
+          ],
+          "tags": [
+            "taxes"
+          ],
+          "position": 93
+        },
+        {
+          "id": "tax-deductions-vs-credits",
+          "title": "Tax Deductions vs Credits",
+          "difficulty": 2,
+          "prerequisites": [
+            "income-tax-basics"
+          ],
+          "tags": [
+            "taxes"
+          ],
+          "position": 94
+        },
+        {
+          "id": "standard-vs-itemized-deductions",
+          "title": "Standard vs Itemized Deductions",
+          "difficulty": 2,
+          "prerequisites": [
+            "tax-deductions-vs-credits"
+          ],
+          "tags": [
+            "taxes"
+          ],
+          "position": 95
+        },
+        {
+          "id": "payroll-taxes",
+          "title": "Payroll Taxes",
+          "difficulty": 2,
+          "prerequisites": [
+            "paycheck-anatomy"
+          ],
+          "tags": [
+            "taxes",
+            "income"
+          ],
+          "position": 96
+        },
+        {
+          "id": "tax-advantaged-accounts-intro",
+          "title": "Tax-Advantaged Accounts (Intro)",
+          "difficulty": 2,
+          "prerequisites": [
+            "income-tax-basics"
+          ],
+          "tags": [
+            "taxes",
+            "retirement"
+          ],
+          "position": 97
+        },
+        {
+          "id": "retirement-accounts-overview",
+          "title": "Retirement Accounts Overview",
+          "difficulty": 2,
+          "prerequisites": [
+            "tax-advantaged-accounts-intro"
+          ],
+          "tags": [
+            "retirement",
+            "planning"
+          ],
+          "position": 98
+        },
+        {
+          "id": "employer-sponsored-retirement-plans",
+          "title": "Employer-Sponsored Retirement Plans",
+          "difficulty": 2,
+          "prerequisites": [
+            "retirement-accounts-overview"
+          ],
+          "tags": [
+            "retirement",
+            "planning"
+          ],
+          "position": 99
+        },
+        {
+          "id": "employer-match-basics",
+          "title": "Employer Match Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "employer-sponsored-retirement-plans"
+          ],
+          "tags": [
+            "retirement",
+            "planning"
+          ],
+          "position": 100
+        },
+        {
+          "id": "individual-retirement-accounts",
+          "title": "Individual Retirement Accounts",
+          "difficulty": 2,
+          "prerequisites": [
+            "retirement-accounts-overview"
+          ],
+          "tags": [
+            "retirement",
+            "planning"
+          ],
+          "position": 101
+        },
+        {
+          "id": "traditional-vs-roth-accounts",
+          "title": "Traditional vs Roth Accounts",
+          "difficulty": 3,
+          "prerequisites": [
+            "individual-retirement-accounts"
+          ],
+          "tags": [
+            "retirement",
+            "taxes"
+          ],
+          "position": 102
+        },
+        {
+          "id": "required-minimum-distributions",
+          "title": "Required Minimum Distributions",
+          "difficulty": 3,
+          "prerequisites": [
+            "traditional-vs-roth-accounts"
+          ],
+          "tags": [
+            "retirement",
+            "taxes"
+          ],
+          "position": 103
+        },
+        {
+          "id": "retirement-account-early-withdrawal",
+          "title": "Early Withdrawal Penalties",
+          "difficulty": 2,
+          "prerequisites": [
+            "traditional-vs-roth-accounts"
+          ],
+          "tags": [
+            "retirement",
+            "taxes"
+          ],
+          "position": 104
+        },
+        {
+          "id": "insurance-basics",
+          "title": "Insurance Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "risk-vs-uncertainty"
+          ],
+          "tags": [
+            "insurance",
+            "risk"
+          ],
+          "position": 105
+        },
+        {
+          "id": "premiums-deductibles-and-limits",
+          "title": "Premiums, Deductibles, and Limits",
+          "difficulty": 2,
+          "prerequisites": [
+            "insurance-basics"
+          ],
+          "tags": [
+            "insurance"
+          ],
+          "position": 106
+        },
+        {
+          "id": "health-insurance-basics",
+          "title": "Health Insurance Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "premiums-deductibles-and-limits"
+          ],
+          "tags": [
+            "insurance"
+          ],
+          "position": 107
+        },
+        {
+          "id": "life-insurance-basics",
+          "title": "Life Insurance Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "insurance-basics"
+          ],
+          "tags": [
+            "insurance"
+          ],
+          "position": 108
+        },
+        {
+          "id": "term-vs-whole-life-insurance",
+          "title": "Term vs Whole Life Insurance",
+          "difficulty": 3,
+          "prerequisites": [
+            "life-insurance-basics"
+          ],
+          "tags": [
+            "insurance"
+          ],
+          "position": 109
+        },
+        {
+          "id": "disability-insurance",
+          "title": "Disability Insurance",
+          "difficulty": 2,
+          "prerequisites": [
+            "insurance-basics"
+          ],
+          "tags": [
+            "insurance"
+          ],
+          "position": 110
+        },
+        {
+          "id": "property-and-casualty-insurance",
+          "title": "Property and Casualty Insurance",
+          "difficulty": 2,
+          "prerequisites": [
+            "insurance-basics"
+          ],
+          "tags": [
+            "insurance",
+            "real-estate"
+          ],
+          "position": 111
+        },
+        {
+          "id": "umbrella-insurance",
+          "title": "Umbrella Insurance",
+          "difficulty": 3,
+          "prerequisites": [
+            "property-and-casualty-insurance"
+          ],
+          "tags": [
+            "insurance"
+          ],
+          "position": 112
+        },
+        {
+          "id": "estate-planning-basics",
+          "title": "Estate Planning Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "net-worth"
+          ],
+          "tags": [
+            "estate",
+            "planning"
+          ],
+          "position": 113
+        },
+        {
+          "id": "wills-and-beneficiaries",
+          "title": "Wills and Beneficiaries",
+          "difficulty": 2,
+          "prerequisites": [
+            "estate-planning-basics"
+          ],
+          "tags": [
+            "estate",
+            "planning"
+          ],
+          "position": 114
+        },
+        {
+          "id": "trusts-basics",
+          "title": "Trusts Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "wills-and-beneficiaries"
+          ],
+          "tags": [
+            "estate",
+            "planning"
+          ],
+          "position": 115
+        },
+        {
+          "id": "power-of-attorney",
+          "title": "Power of Attorney",
+          "difficulty": 2,
+          "prerequisites": [
+            "wills-and-beneficiaries"
+          ],
+          "tags": [
+            "estate",
+            "legal"
+          ],
+          "position": 116
+        },
+        {
+          "id": "financial-planning-life-stages",
+          "title": "Financial Planning Across Life Stages",
+          "difficulty": 2,
+          "prerequisites": [
+            "financial-goals-setting"
+          ],
+          "tags": [
+            "planning"
+          ],
+          "position": 117
+        },
+        {
+          "id": "inflation-and-cost-of-living-adjustments",
+          "title": "Inflation and Cost-of-Living Adjustments",
+          "difficulty": 2,
+          "prerequisites": [
+            "inflation-basics"
+          ],
+          "tags": [
+            "inflation",
+            "planning"
+          ],
+          "position": 118
+        },
+        {
+          "id": "identity-theft-and-fraud-protection",
+          "title": "Identity Theft and Fraud Protection",
+          "difficulty": 2,
+          "prerequisites": [
+            "financial-institutions-overview"
+          ],
+          "tags": [
+            "security",
+            "consumer-protection"
+          ],
+          "position": 119
+        }
+      ]
+    },
+    {
+      "id": "investing-foundations",
+      "category": "Investing",
+      "title": "Investing Foundations",
+      "description": "Core investment vehicles, markets, accounts, and the basic mechanics of building a portfolio.",
+      "position": 4,
+      "difficulty": 2,
+      "concepts": [
+        {
+          "id": "what-is-investing",
+          "title": "What Is Investing",
+          "difficulty": 1,
+          "prerequisites": [
+            "saving-vs-investing"
+          ],
+          "tags": [
+            "investing",
+            "basics"
+          ],
+          "position": 120
+        },
+        {
+          "id": "stocks-basics",
+          "title": "Stocks Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-investing"
+          ],
+          "tags": [
+            "stocks",
+            "basics"
+          ],
+          "position": 121
+        },
+        {
+          "id": "shareholders-and-ownership",
+          "title": "Shareholders and Ownership",
+          "difficulty": 2,
+          "prerequisites": [
+            "stocks-basics"
+          ],
+          "tags": [
+            "stocks",
+            "ownership"
+          ],
+          "position": 122
+        },
+        {
+          "id": "common-vs-preferred-stock",
+          "title": "Common vs Preferred Stock",
+          "difficulty": 2,
+          "prerequisites": [
+            "shareholders-and-ownership"
+          ],
+          "tags": [
+            "stocks"
+          ],
+          "position": 123
+        },
+        {
+          "id": "bonds-basics",
+          "title": "Bonds Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-investing"
+          ],
+          "tags": [
+            "bonds",
+            "basics"
+          ],
+          "position": 124
+        },
+        {
+          "id": "bond-yields-and-prices",
+          "title": "Bond Yields and Prices",
+          "difficulty": 3,
+          "prerequisites": [
+            "bonds-basics"
+          ],
+          "tags": [
+            "bonds",
+            "rates"
+          ],
+          "position": 125
+        },
+        {
+          "id": "bond-duration",
+          "title": "Bond Duration",
+          "difficulty": 3,
+          "prerequisites": [
+            "bond-yields-and-prices"
+          ],
+          "tags": [
+            "bonds",
+            "risk"
+          ],
+          "position": 126
+        },
+        {
+          "id": "credit-ratings-on-bonds",
+          "title": "Credit Ratings on Bonds",
+          "difficulty": 2,
+          "prerequisites": [
+            "bonds-basics"
+          ],
+          "tags": [
+            "bonds",
+            "risk"
+          ],
+          "position": 127
+        },
+        {
+          "id": "government-vs-corporate-bonds",
+          "title": "Government vs Corporate Bonds",
+          "difficulty": 2,
+          "prerequisites": [
+            "credit-ratings-on-bonds"
+          ],
+          "tags": [
+            "bonds"
+          ],
+          "position": 128
+        },
+        {
+          "id": "mutual-funds-basics",
+          "title": "Mutual Funds Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-investing"
+          ],
+          "tags": [
+            "funds",
+            "basics"
+          ],
+          "position": 129
+        },
+        {
+          "id": "etfs-basics",
+          "title": "ETFs Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "mutual-funds-basics"
+          ],
+          "tags": [
+            "funds",
+            "etfs"
+          ],
+          "position": 130
+        },
+        {
+          "id": "index-funds",
+          "title": "Index Funds",
+          "difficulty": 2,
+          "prerequisites": [
+            "etfs-basics"
+          ],
+          "tags": [
+            "funds",
+            "indexing"
+          ],
+          "position": 131
+        },
+        {
+          "id": "active-vs-passive-investing",
+          "title": "Active vs Passive Investing",
+          "difficulty": 2,
+          "prerequisites": [
+            "index-funds"
+          ],
+          "tags": [
+            "strategy",
+            "funds"
+          ],
+          "position": 132
+        },
+        {
+          "id": "expense-ratios",
+          "title": "Expense Ratios",
+          "difficulty": 2,
+          "prerequisites": [
+            "mutual-funds-basics"
+          ],
+          "tags": [
+            "funds",
+            "fees"
+          ],
+          "position": 133
+        },
+        {
+          "id": "dividends-basics",
+          "title": "Dividends Basics",
+          "difficulty": 1,
+          "prerequisites": [
+            "stocks-basics"
+          ],
+          "tags": [
+            "stocks",
+            "income"
+          ],
+          "position": 134
+        },
+        {
+          "id": "dividend-yield",
+          "title": "Dividend Yield",
+          "difficulty": 2,
+          "prerequisites": [
+            "dividends-basics"
+          ],
+          "tags": [
+            "stocks",
+            "income"
+          ],
+          "position": 135
+        },
+        {
+          "id": "dividend-reinvestment",
+          "title": "Dividend Reinvestment",
+          "difficulty": 2,
+          "prerequisites": [
+            "dividend-yield"
+          ],
+          "tags": [
+            "stocks",
+            "strategy"
+          ],
+          "position": 136
+        },
+        {
+          "id": "capital-gains-basics",
+          "title": "Capital Gains Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "stocks-basics"
+          ],
+          "tags": [
+            "taxes",
+            "investing"
+          ],
+          "position": 137
+        },
+        {
+          "id": "short-term-vs-long-term-capital-gains",
+          "title": "Short-Term vs Long-Term Capital Gains",
+          "difficulty": 2,
+          "prerequisites": [
+            "capital-gains-basics"
+          ],
+          "tags": [
+            "taxes"
+          ],
+          "position": 138
+        },
+        {
+          "id": "brokerage-accounts",
+          "title": "Brokerage Accounts",
+          "difficulty": 1,
+          "prerequisites": [
+            "what-is-investing"
+          ],
+          "tags": [
+            "accounts",
+            "basics"
+          ],
+          "position": 139
+        },
+        {
+          "id": "taxable-vs-tax-advantaged-accounts",
+          "title": "Taxable vs Tax-Advantaged Accounts",
+          "difficulty": 2,
+          "prerequisites": [
+            "brokerage-accounts"
+          ],
+          "tags": [
+            "accounts",
+            "taxes"
+          ],
+          "position": 140
+        },
+        {
+          "id": "stock-market-indices",
+          "title": "Stock Market Indices",
+          "difficulty": 1,
+          "prerequisites": [
+            "stocks-basics"
+          ],
+          "tags": [
+            "markets",
+            "basics"
+          ],
+          "position": 141
+        },
+        {
+          "id": "how-stock-exchanges-work",
+          "title": "How Stock Exchanges Work",
+          "difficulty": 2,
+          "prerequisites": [
+            "stock-market-indices"
+          ],
+          "tags": [
+            "markets"
+          ],
+          "position": 142
+        },
+        {
+          "id": "market-orders-vs-limit-orders",
+          "title": "Market Orders vs Limit Orders",
+          "difficulty": 2,
+          "prerequisites": [
+            "how-stock-exchanges-work"
+          ],
+          "tags": [
+            "trading"
+          ],
+          "position": 143
+        },
+        {
+          "id": "bid-ask-spread",
+          "title": "Bid-Ask Spread",
+          "difficulty": 2,
+          "prerequisites": [
+            "market-orders-vs-limit-orders"
+          ],
+          "tags": [
+            "trading",
+            "markets"
+          ],
+          "position": 144
+        },
+        {
+          "id": "market-makers",
+          "title": "Market Makers",
+          "difficulty": 3,
+          "prerequisites": [
+            "bid-ask-spread"
+          ],
+          "tags": [
+            "markets",
+            "trading"
+          ],
+          "position": 145
+        },
+        {
+          "id": "dollar-cost-averaging",
+          "title": "Dollar-Cost Averaging",
+          "difficulty": 2,
+          "prerequisites": [
+            "diversification-intro"
+          ],
+          "tags": [
+            "strategy",
+            "investing"
+          ],
+          "position": 146
+        },
+        {
+          "id": "asset-allocation",
+          "title": "Asset Allocation",
+          "difficulty": 2,
+          "prerequisites": [
+            "dollar-cost-averaging"
+          ],
+          "tags": [
+            "strategy",
+            "portfolio"
+          ],
+          "position": 147
+        },
+        {
+          "id": "rebalancing",
+          "title": "Rebalancing",
+          "difficulty": 2,
+          "prerequisites": [
+            "asset-allocation"
+          ],
+          "tags": [
+            "strategy",
+            "portfolio"
+          ],
+          "position": 148
+        },
+        {
+          "id": "risk-tolerance",
+          "title": "Risk Tolerance",
+          "difficulty": 2,
+          "prerequisites": [
+            "risk-return-tradeoff"
+          ],
+          "tags": [
+            "risk",
+            "planning"
+          ],
+          "position": 149
+        },
+        {
+          "id": "time-horizon",
+          "title": "Time Horizon",
+          "difficulty": 2,
+          "prerequisites": [
+            "risk-tolerance"
+          ],
+          "tags": [
+            "planning",
+            "strategy"
+          ],
+          "position": 150
+        },
+        {
+          "id": "volatility-basics",
+          "title": "Volatility Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "risk-return-tradeoff"
+          ],
+          "tags": [
+            "risk",
+            "markets"
+          ],
+          "position": 151
+        },
+        {
+          "id": "standard-deviation-as-risk-measure",
+          "title": "Standard Deviation as a Risk Measure",
+          "difficulty": 3,
+          "prerequisites": [
+            "volatility-basics"
+          ],
+          "tags": [
+            "risk",
+            "statistics"
+          ],
+          "position": 152
+        },
+        {
+          "id": "correlation-basics",
+          "title": "Correlation Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "standard-deviation-as-risk-measure"
+          ],
+          "tags": [
+            "statistics",
+            "portfolio"
+          ],
+          "position": 153
+        },
+        {
+          "id": "modern-portfolio-theory-intro",
+          "title": "Modern Portfolio Theory (Intro)",
+          "difficulty": 3,
+          "prerequisites": [
+            "correlation-basics"
+          ],
+          "tags": [
+            "portfolio",
+            "theory"
+          ],
+          "position": 154
+        },
+        {
+          "id": "efficient-market-hypothesis",
+          "title": "Efficient Market Hypothesis",
+          "difficulty": 3,
+          "prerequisites": [
+            "modern-portfolio-theory-intro"
+          ],
+          "tags": [
+            "theory",
+            "markets"
+          ],
+          "position": 155
+        },
+        {
+          "id": "bull-vs-bear-markets",
+          "title": "Bull vs Bear Markets",
+          "difficulty": 1,
+          "prerequisites": [
+            "stock-market-indices"
+          ],
+          "tags": [
+            "markets",
+            "basics"
+          ],
+          "position": 156
+        },
+        {
+          "id": "market-corrections-and-crashes",
+          "title": "Market Corrections and Crashes",
+          "difficulty": 2,
+          "prerequisites": [
+            "bull-vs-bear-markets"
+          ],
+          "tags": [
+            "markets",
+            "risk"
+          ],
+          "position": 157
+        },
+        {
+          "id": "dividends-vs-growth-stocks",
+          "title": "Dividend vs Growth Stocks",
+          "difficulty": 2,
+          "prerequisites": [
+            "dividend-yield"
+          ],
+          "tags": [
+            "stocks",
+            "strategy"
+          ],
+          "position": 158
+        },
+        {
+          "id": "real-estate-investment-trusts",
+          "title": "Real Estate Investment Trusts (REITs)",
+          "difficulty": 2,
+          "prerequisites": [
+            "etfs-basics"
+          ],
+          "tags": [
+            "real-estate",
+            "funds"
+          ],
+          "position": 159
+        },
+        {
+          "id": "robo-advisors",
+          "title": "Robo-Advisors",
+          "difficulty": 2,
+          "prerequisites": [
+            "asset-allocation"
+          ],
+          "tags": [
+            "accounts",
+            "technology"
+          ],
+          "position": 160
+        },
+        {
+          "id": "fractional-shares",
+          "title": "Fractional Shares",
+          "difficulty": 1,
+          "prerequisites": [
+            "brokerage-accounts"
+          ],
+          "tags": [
+            "stocks",
+            "basics"
+          ],
+          "position": 161
+        },
+        {
+          "id": "margin-accounts-basics",
+          "title": "Margin Accounts (Basics)",
+          "difficulty": 3,
+          "prerequisites": [
+            "brokerage-accounts"
+          ],
+          "tags": [
+            "trading",
+            "risk"
+          ],
+          "position": 162
+        }
+      ]
+    },
+    {
+      "id": "valuation",
+      "category": "Valuation",
+      "title": "Valuation Fundamentals",
+      "description": "Methods for valuing companies, cash flows, and securities, building on accounting and TVM concepts.",
+      "position": 5,
+      "difficulty": 3,
+      "concepts": [
+        {
+          "id": "intrinsic-value-vs-market-price",
+          "title": "Intrinsic Value vs Market Price",
+          "difficulty": 2,
+          "prerequisites": [
+            "efficient-market-hypothesis"
+          ],
+          "tags": [
+            "valuation",
+            "theory"
+          ],
+          "position": 163
+        },
+        {
+          "id": "discounted-cash-flow-intro",
+          "title": "Discounted Cash Flow (Intro)",
+          "difficulty": 3,
+          "prerequisites": [
+            "present-value",
+            "intrinsic-value-vs-market-price"
+          ],
+          "tags": [
+            "valuation",
+            "dcf"
+          ],
+          "position": 164
+        },
+        {
+          "id": "discount-rate-selection",
+          "title": "Discount Rate Selection",
+          "difficulty": 3,
+          "prerequisites": [
+            "discounted-cash-flow-intro"
+          ],
+          "tags": [
+            "valuation",
+            "dcf"
+          ],
+          "position": 165
+        },
+        {
+          "id": "terminal-value",
+          "title": "Terminal Value",
+          "difficulty": 3,
+          "prerequisites": [
+            "discounted-cash-flow-intro"
+          ],
+          "tags": [
+            "valuation",
+            "dcf"
+          ],
+          "position": 166
+        },
+        {
+          "id": "free-cash-flow",
+          "title": "Free Cash Flow",
+          "difficulty": 3,
+          "prerequisites": [
+            "cash-flow-statement-basics"
+          ],
+          "tags": [
+            "valuation",
+            "cash-flow"
+          ],
+          "position": 167
+        },
+        {
+          "id": "dcf-model-construction",
+          "title": "DCF Model Construction",
+          "difficulty": 4,
+          "prerequisites": [
+            "terminal-value",
+            "free-cash-flow"
+          ],
+          "tags": [
+            "valuation",
+            "dcf",
+            "modeling"
+          ],
+          "position": 168
+        },
+        {
+          "id": "price-to-earnings-ratio",
+          "title": "Price-to-Earnings Ratio",
+          "difficulty": 2,
+          "prerequisites": [
+            "income-statement-basics"
+          ],
+          "tags": [
+            "valuation",
+            "ratios"
+          ],
+          "position": 169
+        },
+        {
+          "id": "earnings-per-share",
+          "title": "Earnings Per Share",
+          "difficulty": 2,
+          "prerequisites": [
+            "price-to-earnings-ratio"
+          ],
+          "tags": [
+            "valuation",
+            "ratios"
+          ],
+          "position": 170
+        },
+        {
+          "id": "price-to-book-ratio",
+          "title": "Price-to-Book Ratio",
+          "difficulty": 2,
+          "prerequisites": [
+            "balance-sheet-basics"
+          ],
+          "tags": [
+            "valuation",
+            "ratios"
+          ],
+          "position": 171
+        },
+        {
+          "id": "price-to-sales-ratio",
+          "title": "Price-to-Sales Ratio",
+          "difficulty": 2,
+          "prerequisites": [
+            "price-to-earnings-ratio"
+          ],
+          "tags": [
+            "valuation",
+            "ratios"
+          ],
+          "position": 172
+        },
+        {
+          "id": "ev-to-ebitda",
+          "title": "EV/EBITDA",
+          "difficulty": 3,
+          "prerequisites": [
+            "price-to-sales-ratio"
+          ],
+          "tags": [
+            "valuation",
+            "ratios"
+          ],
+          "position": 173
+        },
+        {
+          "id": "enterprise-value",
+          "title": "Enterprise Value",
+          "difficulty": 3,
+          "prerequisites": [
+            "ev-to-ebitda"
+          ],
+          "tags": [
+            "valuation"
+          ],
+          "position": 174
+        },
+        {
+          "id": "comparable-company-analysis",
+          "title": "Comparable Company Analysis",
+          "difficulty": 3,
+          "prerequisites": [
+            "enterprise-value"
+          ],
+          "tags": [
+            "valuation",
+            "comps"
+          ],
+          "position": 175
+        },
+        {
+          "id": "precedent-transactions-analysis",
+          "title": "Precedent Transactions Analysis",
+          "difficulty": 3,
+          "prerequisites": [
+            "comparable-company-analysis"
+          ],
+          "tags": [
+            "valuation",
+            "comps"
+          ],
+          "position": 176
+        },
+        {
+          "id": "dividend-discount-model",
+          "title": "Dividend Discount Model",
+          "difficulty": 3,
+          "prerequisites": [
+            "discounted-cash-flow-intro"
+          ],
+          "tags": [
+            "valuation",
+            "dcf",
+            "dividends"
+          ],
+          "position": 177
+        },
+        {
+          "id": "gordon-growth-model",
+          "title": "Gordon Growth Model",
+          "difficulty": 3,
+          "prerequisites": [
+            "dividend-discount-model"
+          ],
+          "tags": [
+            "valuation",
+            "dividends"
+          ],
+          "position": 178
+        },
+        {
+          "id": "weighted-average-cost-of-capital",
+          "title": "Weighted Average Cost of Capital",
+          "difficulty": 4,
+          "prerequisites": [
+            "discount-rate-selection"
+          ],
+          "tags": [
+            "valuation",
+            "wacc"
+          ],
+          "position": 179
+        },
+        {
+          "id": "cost-of-equity",
+          "title": "Cost of Equity",
+          "difficulty": 4,
+          "prerequisites": [
+            "weighted-average-cost-of-capital"
+          ],
+          "tags": [
+            "valuation",
+            "wacc"
+          ],
+          "position": 180
+        },
+        {
+          "id": "cost-of-debt",
+          "title": "Cost of Debt",
+          "difficulty": 3,
+          "prerequisites": [
+            "weighted-average-cost-of-capital"
+          ],
+          "tags": [
+            "valuation",
+            "wacc",
+            "debt"
+          ],
+          "position": 181
+        },
+        {
+          "id": "capital-asset-pricing-model",
+          "title": "Capital Asset Pricing Model",
+          "difficulty": 4,
+          "prerequisites": [
+            "cost-of-equity"
+          ],
+          "tags": [
+            "valuation",
+            "theory"
+          ],
+          "position": 182
+        },
+        {
+          "id": "beta-as-risk-measure",
+          "title": "Beta as a Risk Measure",
+          "difficulty": 3,
+          "prerequisites": [
+            "capital-asset-pricing-model"
+          ],
+          "tags": [
+            "valuation",
+            "risk",
+            "statistics"
+          ],
+          "position": 183
+        },
+        {
+          "id": "growth-rate-assumptions",
+          "title": "Growth Rate Assumptions",
+          "difficulty": 3,
+          "prerequisites": [
+            "dcf-model-construction"
+          ],
+          "tags": [
+            "valuation",
+            "modeling"
+          ],
+          "position": 184
+        },
+        {
+          "id": "sensitivity-analysis",
+          "title": "Sensitivity Analysis",
+          "difficulty": 3,
+          "prerequisites": [
+            "growth-rate-assumptions"
+          ],
+          "tags": [
+            "modeling",
+            "risk"
+          ],
+          "position": 185
+        },
+        {
+          "id": "scenario-analysis",
+          "title": "Scenario Analysis",
+          "difficulty": 3,
+          "prerequisites": [
+            "sensitivity-analysis"
+          ],
+          "tags": [
+            "modeling",
+            "risk"
+          ],
+          "position": 186
+        },
+        {
+          "id": "margin-of-safety",
+          "title": "Margin of Safety",
+          "difficulty": 2,
+          "prerequisites": [
+            "intrinsic-value-vs-market-price"
+          ],
+          "tags": [
+            "valuation",
+            "strategy"
+          ],
+          "position": 187
+        },
+        {
+          "id": "relative-valuation-vs-absolute-valuation",
+          "title": "Relative vs Absolute Valuation",
+          "difficulty": 3,
+          "prerequisites": [
+            "comparable-company-analysis",
+            "dcf-model-construction"
+          ],
+          "tags": [
+            "valuation",
+            "theory"
+          ],
+          "position": 188
+        },
+        {
+          "id": "asset-based-valuation",
+          "title": "Asset-Based Valuation",
+          "difficulty": 3,
+          "prerequisites": [
+            "balance-sheet-basics"
+          ],
+          "tags": [
+            "valuation"
+          ],
+          "position": 189
+        },
+        {
+          "id": "liquidation-value",
+          "title": "Liquidation Value",
+          "difficulty": 3,
+          "prerequisites": [
+            "asset-based-valuation"
+          ],
+          "tags": [
+            "valuation"
+          ],
+          "position": 190
+        },
+        {
+          "id": "replacement-cost-method",
+          "title": "Replacement Cost Method",
+          "difficulty": 3,
+          "prerequisites": [
+            "asset-based-valuation"
+          ],
+          "tags": [
+            "valuation"
+          ],
+          "position": 191
+        },
+        {
+          "id": "sum-of-the-parts-valuation",
+          "title": "Sum-of-the-Parts Valuation",
+          "difficulty": 4,
+          "prerequisites": [
+            "relative-valuation-vs-absolute-valuation"
+          ],
+          "tags": [
+            "valuation",
+            "modeling"
+          ],
+          "position": 192
+        },
+        {
+          "id": "valuation-multiples-pitfalls",
+          "title": "Pitfalls of Valuation Multiples",
+          "difficulty": 3,
+          "prerequisites": [
+            "ev-to-ebitda"
+          ],
+          "tags": [
+            "valuation",
+            "ratios"
+          ],
+          "position": 193
+        },
+        {
+          "id": "normalized-earnings",
+          "title": "Normalized Earnings",
+          "difficulty": 3,
+          "prerequisites": [
+            "earnings-per-share"
+          ],
+          "tags": [
+            "valuation",
+            "accounting"
+          ],
+          "position": 194
+        },
+        {
+          "id": "working-capital-in-valuation",
+          "title": "Working Capital in Valuation",
+          "difficulty": 3,
+          "prerequisites": [
+            "free-cash-flow"
+          ],
+          "tags": [
+            "valuation",
+            "accounting"
+          ],
+          "position": 195
+        },
+        {
+          "id": "capital-expenditures-in-valuation",
+          "title": "Capital Expenditures in Valuation",
+          "difficulty": 3,
+          "prerequisites": [
+            "free-cash-flow"
+          ],
+          "tags": [
+            "valuation",
+            "accounting"
+          ],
+          "position": 196
+        }
+      ]
+    },
+    {
+      "id": "economics",
+      "category": "Economics",
+      "title": "Economic Principles",
+      "description": "Macro and microeconomic concepts that shape markets, interest rates, and financial decisions.",
+      "position": 6,
+      "difficulty": 2,
+      "concepts": [
+        {
+          "id": "supply-and-demand",
+          "title": "Supply and Demand",
+          "difficulty": 1,
+          "prerequisites": [
+            "marginal-utility"
+          ],
+          "tags": [
+            "economics",
+            "basics"
+          ],
+          "position": 197
+        },
+        {
+          "id": "market-equilibrium",
+          "title": "Market Equilibrium",
+          "difficulty": 2,
+          "prerequisites": [
+            "supply-and-demand"
+          ],
+          "tags": [
+            "economics"
+          ],
+          "position": 198
+        },
+        {
+          "id": "price-elasticity",
+          "title": "Price Elasticity",
+          "difficulty": 2,
+          "prerequisites": [
+            "market-equilibrium"
+          ],
+          "tags": [
+            "economics"
+          ],
+          "position": 199
+        },
+        {
+          "id": "gross-domestic-product",
+          "title": "Gross Domestic Product (GDP)",
+          "difficulty": 2,
+          "prerequisites": [
+            "central-banks-intro"
+          ],
+          "tags": [
+            "economics",
+            "macro"
+          ],
+          "position": 200
+        },
+        {
+          "id": "gdp-growth-and-recessions",
+          "title": "GDP Growth and Recessions",
+          "difficulty": 2,
+          "prerequisites": [
+            "gross-domestic-product"
+          ],
+          "tags": [
+            "economics",
+            "macro"
+          ],
+          "position": 201
+        },
+        {
+          "id": "unemployment-rate-basics",
+          "title": "Unemployment Rate Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "gross-domestic-product"
+          ],
+          "tags": [
+            "economics",
+            "macro"
+          ],
+          "position": 202
+        },
+        {
+          "id": "labor-market-basics",
+          "title": "Labor Market Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "unemployment-rate-basics"
+          ],
+          "tags": [
+            "economics",
+            "labor"
+          ],
+          "position": 203
+        },
+        {
+          "id": "consumer-price-index",
+          "title": "Consumer Price Index",
+          "difficulty": 2,
+          "prerequisites": [
+            "inflation-basics"
+          ],
+          "tags": [
+            "economics",
+            "inflation"
+          ],
+          "position": 204
+        },
+        {
+          "id": "monetary-policy-basics",
+          "title": "Monetary Policy Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "central-banks-intro"
+          ],
+          "tags": [
+            "economics",
+            "policy"
+          ],
+          "position": 205
+        },
+        {
+          "id": "interest-rates-and-the-fed",
+          "title": "Interest Rates and the Fed",
+          "difficulty": 3,
+          "prerequisites": [
+            "monetary-policy-basics"
+          ],
+          "tags": [
+            "economics",
+            "rates",
+            "policy"
+          ],
+          "position": 206
+        },
+        {
+          "id": "fiscal-policy-basics",
+          "title": "Fiscal Policy Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "gross-domestic-product"
+          ],
+          "tags": [
+            "economics",
+            "policy"
+          ],
+          "position": 207
+        },
+        {
+          "id": "government-budget-deficits",
+          "title": "Government Budget Deficits",
+          "difficulty": 2,
+          "prerequisites": [
+            "fiscal-policy-basics"
+          ],
+          "tags": [
+            "economics",
+            "policy"
+          ],
+          "position": 208
+        },
+        {
+          "id": "national-debt-basics",
+          "title": "National Debt Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "government-budget-deficits"
+          ],
+          "tags": [
+            "economics",
+            "debt",
+            "policy"
+          ],
+          "position": 209
+        },
+        {
+          "id": "yield-curve-basics",
+          "title": "Yield Curve Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "bond-yields-and-prices",
+            "interest-rates-and-the-fed"
+          ],
+          "tags": [
+            "economics",
+            "bonds",
+            "rates"
+          ],
+          "position": 210
+        },
+        {
+          "id": "inverted-yield-curve",
+          "title": "Inverted Yield Curve",
+          "difficulty": 3,
+          "prerequisites": [
+            "yield-curve-basics"
+          ],
+          "tags": [
+            "economics",
+            "bonds",
+            "risk"
+          ],
+          "position": 211
+        },
+        {
+          "id": "business-cycle",
+          "title": "Business Cycle",
+          "difficulty": 2,
+          "prerequisites": [
+            "gdp-growth-and-recessions"
+          ],
+          "tags": [
+            "economics",
+            "macro"
+          ],
+          "position": 212
+        },
+        {
+          "id": "leading-vs-lagging-indicators",
+          "title": "Leading vs Lagging Indicators",
+          "difficulty": 2,
+          "prerequisites": [
+            "business-cycle"
+          ],
+          "tags": [
+            "economics",
+            "macro"
+          ],
+          "position": 213
+        },
+        {
+          "id": "exchange-rates-basics",
+          "title": "Exchange Rates Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "purchasing-power"
+          ],
+          "tags": [
+            "economics",
+            "currency"
+          ],
+          "position": 214
+        },
+        {
+          "id": "currency-appreciation-and-depreciation",
+          "title": "Currency Appreciation and Depreciation",
+          "difficulty": 2,
+          "prerequisites": [
+            "exchange-rates-basics"
+          ],
+          "tags": [
+            "economics",
+            "currency"
+          ],
+          "position": 215
+        },
+        {
+          "id": "trade-balance-basics",
+          "title": "Trade Balance Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "exchange-rates-basics"
+          ],
+          "tags": [
+            "economics",
+            "trade"
+          ],
+          "position": 216
+        },
+        {
+          "id": "comparative-advantage",
+          "title": "Comparative Advantage",
+          "difficulty": 2,
+          "prerequisites": [
+            "trade-balance-basics"
+          ],
+          "tags": [
+            "economics",
+            "trade"
+          ],
+          "position": 217
+        },
+        {
+          "id": "opportunity-cost-in-trade",
+          "title": "Opportunity Cost in Trade",
+          "difficulty": 2,
+          "prerequisites": [
+            "comparative-advantage"
+          ],
+          "tags": [
+            "economics",
+            "trade"
+          ],
+          "position": 218
+        },
+        {
+          "id": "market-structures-overview",
+          "title": "Market Structures Overview",
+          "difficulty": 2,
+          "prerequisites": [
+            "market-equilibrium"
+          ],
+          "tags": [
+            "economics",
+            "market-structure"
+          ],
+          "position": 219
+        },
+        {
+          "id": "monopoly-vs-competition",
+          "title": "Monopoly vs Perfect Competition",
+          "difficulty": 2,
+          "prerequisites": [
+            "market-structures-overview"
+          ],
+          "tags": [
+            "economics",
+            "market-structure"
+          ],
+          "position": 220
+        },
+        {
+          "id": "externalities",
+          "title": "Externalities",
+          "difficulty": 2,
+          "prerequisites": [
+            "market-equilibrium"
+          ],
+          "tags": [
+            "economics"
+          ],
+          "position": 221
+        },
+        {
+          "id": "public-goods",
+          "title": "Public Goods",
+          "difficulty": 2,
+          "prerequisites": [
+            "externalities"
+          ],
+          "tags": [
+            "economics"
+          ],
+          "position": 222
+        },
+        {
+          "id": "behavioral-economics-intro",
+          "title": "Behavioral Economics (Intro)",
+          "difficulty": 2,
+          "prerequisites": [
+            "marginal-utility"
+          ],
+          "tags": [
+            "economics",
+            "behavioral"
+          ],
+          "position": 223
+        },
+        {
+          "id": "cognitive-biases-in-finance",
+          "title": "Cognitive Biases in Finance",
+          "difficulty": 2,
+          "prerequisites": [
+            "behavioral-economics-intro"
+          ],
+          "tags": [
+            "behavioral",
+            "investing"
+          ],
+          "position": 224
+        },
+        {
+          "id": "loss-aversion",
+          "title": "Loss Aversion",
+          "difficulty": 2,
+          "prerequisites": [
+            "cognitive-biases-in-finance"
+          ],
+          "tags": [
+            "behavioral",
+            "investing"
+          ],
+          "position": 225
+        },
+        {
+          "id": "herd-behavior",
+          "title": "Herd Behavior",
+          "difficulty": 2,
+          "prerequisites": [
+            "cognitive-biases-in-finance"
+          ],
+          "tags": [
+            "behavioral",
+            "markets"
+          ],
+          "position": 226
+        },
+        {
+          "id": "stagflation",
+          "title": "Stagflation",
+          "difficulty": 3,
+          "prerequisites": [
+            "consumer-price-index",
+            "unemployment-rate-basics"
+          ],
+          "tags": [
+            "economics",
+            "macro"
+          ],
+          "position": 227
+        },
+        {
+          "id": "quantitative-easing",
+          "title": "Quantitative Easing",
+          "difficulty": 3,
+          "prerequisites": [
+            "monetary-policy-basics"
+          ],
+          "tags": [
+            "economics",
+            "policy"
+          ],
+          "position": 228
+        },
+        {
+          "id": "globalization-and-finance",
+          "title": "Globalization and Finance",
+          "difficulty": 2,
+          "prerequisites": [
+            "trade-balance-basics"
+          ],
+          "tags": [
+            "economics",
+            "trade"
+          ],
+          "position": 229
+        }
+      ]
+    },
+    {
+      "id": "real-estate",
+      "category": "Real Estate",
+      "title": "Real Estate Finance",
+      "description": "Property investment, financing, valuation, and the real estate market cycle.",
+      "position": 7,
+      "difficulty": 3,
+      "concepts": [
+        {
+          "id": "real-estate-as-an-asset-class",
+          "title": "Real Estate as an Asset Class",
+          "difficulty": 1,
+          "prerequisites": [
+            "asset-allocation"
+          ],
+          "tags": [
+            "real-estate",
+            "investing"
+          ],
+          "position": 230
+        },
+        {
+          "id": "homeownership-vs-renting",
+          "title": "Homeownership vs Renting",
+          "difficulty": 1,
+          "prerequisites": [
+            "real-estate-as-an-asset-class"
+          ],
+          "tags": [
+            "real-estate",
+            "basics"
+          ],
+          "position": 231
+        },
+        {
+          "id": "down-payments",
+          "title": "Down Payments",
+          "difficulty": 1,
+          "prerequisites": [
+            "mortgages-intro"
+          ],
+          "tags": [
+            "real-estate",
+            "loans"
+          ],
+          "position": 232
+        },
+        {
+          "id": "loan-to-value-ratio",
+          "title": "Loan-to-Value Ratio",
+          "difficulty": 2,
+          "prerequisites": [
+            "down-payments"
+          ],
+          "tags": [
+            "real-estate",
+            "ratios"
+          ],
+          "position": 233
+        },
+        {
+          "id": "private-mortgage-insurance",
+          "title": "Private Mortgage Insurance",
+          "difficulty": 2,
+          "prerequisites": [
+            "loan-to-value-ratio"
+          ],
+          "tags": [
+            "real-estate",
+            "insurance"
+          ],
+          "position": 234
+        },
+        {
+          "id": "closing-costs",
+          "title": "Closing Costs",
+          "difficulty": 1,
+          "prerequisites": [
+            "down-payments"
+          ],
+          "tags": [
+            "real-estate",
+            "basics"
+          ],
+          "position": 235
+        },
+        {
+          "id": "property-taxes",
+          "title": "Property Taxes",
+          "difficulty": 2,
+          "prerequisites": [
+            "closing-costs"
+          ],
+          "tags": [
+            "real-estate",
+            "taxes"
+          ],
+          "position": 236
+        },
+        {
+          "id": "home-equity-basics",
+          "title": "Home Equity Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "loan-to-value-ratio"
+          ],
+          "tags": [
+            "real-estate",
+            "equity"
+          ],
+          "position": 237
+        },
+        {
+          "id": "home-equity-loans-and-helocs",
+          "title": "Home Equity Loans and HELOCs",
+          "difficulty": 2,
+          "prerequisites": [
+            "home-equity-basics"
+          ],
+          "tags": [
+            "real-estate",
+            "loans"
+          ],
+          "position": 238
+        },
+        {
+          "id": "rental-property-basics",
+          "title": "Rental Property Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "real-estate-as-an-asset-class"
+          ],
+          "tags": [
+            "real-estate",
+            "investing"
+          ],
+          "position": 239
+        },
+        {
+          "id": "cap-rate",
+          "title": "Capitalization Rate",
+          "difficulty": 3,
+          "prerequisites": [
+            "rental-property-basics"
+          ],
+          "tags": [
+            "real-estate",
+            "valuation"
+          ],
+          "position": 240
+        },
+        {
+          "id": "cash-on-cash-return",
+          "title": "Cash-on-Cash Return",
+          "difficulty": 3,
+          "prerequisites": [
+            "cap-rate"
+          ],
+          "tags": [
+            "real-estate",
+            "valuation"
+          ],
+          "position": 241
+        },
+        {
+          "id": "net-operating-income",
+          "title": "Net Operating Income",
+          "difficulty": 3,
+          "prerequisites": [
+            "cap-rate"
+          ],
+          "tags": [
+            "real-estate",
+            "valuation"
+          ],
+          "position": 242
+        },
+        {
+          "id": "gross-rent-multiplier",
+          "title": "Gross Rent Multiplier",
+          "difficulty": 2,
+          "prerequisites": [
+            "rental-property-basics"
+          ],
+          "tags": [
+            "real-estate",
+            "valuation"
+          ],
+          "position": 243
+        },
+        {
+          "id": "real-estate-appreciation",
+          "title": "Real Estate Appreciation",
+          "difficulty": 2,
+          "prerequisites": [
+            "real-estate-as-an-asset-class"
+          ],
+          "tags": [
+            "real-estate",
+            "valuation"
+          ],
+          "position": 244
+        },
+        {
+          "id": "leverage-in-real-estate",
+          "title": "Leverage in Real Estate",
+          "difficulty": 3,
+          "prerequisites": [
+            "loan-to-value-ratio"
+          ],
+          "tags": [
+            "real-estate",
+            "leverage"
+          ],
+          "position": 245
+        },
+        {
+          "id": "1031-exchanges",
+          "title": "1031 Exchanges",
+          "difficulty": 3,
+          "prerequisites": [
+            "capital-gains-basics"
+          ],
+          "tags": [
+            "real-estate",
+            "taxes"
+          ],
+          "position": 246
+        },
+        {
+          "id": "real-estate-market-cycles",
+          "title": "Real Estate Market Cycles",
+          "difficulty": 2,
+          "prerequisites": [
+            "business-cycle"
+          ],
+          "tags": [
+            "real-estate",
+            "economics"
+          ],
+          "position": 247
+        },
+        {
+          "id": "interest-rates-and-housing-prices",
+          "title": "Interest Rates and Housing Prices",
+          "difficulty": 3,
+          "prerequisites": [
+            "interest-rates-and-the-fed"
+          ],
+          "tags": [
+            "real-estate",
+            "economics"
+          ],
+          "position": 248
+        },
+        {
+          "id": "property-management-basics",
+          "title": "Property Management Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "rental-property-basics"
+          ],
+          "tags": [
+            "real-estate",
+            "operations"
+          ],
+          "position": 249
+        },
+        {
+          "id": "commercial-vs-residential-real-estate",
+          "title": "Commercial vs Residential Real Estate",
+          "difficulty": 2,
+          "prerequisites": [
+            "real-estate-as-an-asset-class"
+          ],
+          "tags": [
+            "real-estate",
+            "basics"
+          ],
+          "position": 250
+        },
+        {
+          "id": "real-estate-syndications",
+          "title": "Real Estate Syndications",
+          "difficulty": 3,
+          "prerequisites": [
+            "real-estate-investment-trusts"
+          ],
+          "tags": [
+            "real-estate",
+            "investing"
+          ],
+          "position": 251
+        },
+        {
+          "id": "house-flipping-basics",
+          "title": "House Flipping Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "real-estate-appreciation"
+          ],
+          "tags": [
+            "real-estate",
+            "strategy"
+          ],
+          "position": 252
+        },
+        {
+          "id": "zoning-and-land-use",
+          "title": "Zoning and Land Use",
+          "difficulty": 2,
+          "prerequisites": [
+            "commercial-vs-residential-real-estate"
+          ],
+          "tags": [
+            "real-estate",
+            "policy"
+          ],
+          "position": 253
+        },
+        {
+          "id": "depreciation-in-real-estate",
+          "title": "Depreciation in Real Estate",
+          "difficulty": 3,
+          "prerequisites": [
+            "net-operating-income"
+          ],
+          "tags": [
+            "real-estate",
+            "taxes",
+            "accounting"
+          ],
+          "position": 254
+        }
+      ]
+    },
+    {
+      "id": "entrepreneurship",
+      "category": "Entrepreneurship",
+      "title": "Entrepreneurial Finance",
+      "description": "Financial fundamentals for starting, funding, and growing a business.",
+      "position": 8,
+      "difficulty": 3,
+      "concepts": [
+        {
+          "id": "business-entity-types",
+          "title": "Business Entity Types",
+          "difficulty": 2,
+          "prerequisites": [
+            "financial-statements-intro"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "legal"
+          ],
+          "position": 255
+        },
+        {
+          "id": "sole-proprietorship-vs-llc-vs-corporation",
+          "title": "Sole Proprietorship vs LLC vs Corporation",
+          "difficulty": 2,
+          "prerequisites": [
+            "business-entity-types"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "legal"
+          ],
+          "position": 256
+        },
+        {
+          "id": "startup-costs",
+          "title": "Startup Costs",
+          "difficulty": 2,
+          "prerequisites": [
+            "business-entity-types"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "planning"
+          ],
+          "position": 257
+        },
+        {
+          "id": "bootstrapping-vs-external-funding",
+          "title": "Bootstrapping vs External Funding",
+          "difficulty": 2,
+          "prerequisites": [
+            "startup-costs"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "funding"
+          ],
+          "position": 258
+        },
+        {
+          "id": "business-plans-and-financial-projections",
+          "title": "Business Plans and Financial Projections",
+          "difficulty": 2,
+          "prerequisites": [
+            "startup-costs"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "planning"
+          ],
+          "position": 259
+        },
+        {
+          "id": "break-even-analysis",
+          "title": "Break-Even Analysis",
+          "difficulty": 2,
+          "prerequisites": [
+            "fixed-vs-variable-costs"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "analysis"
+          ],
+          "position": 260
+        },
+        {
+          "id": "unit-economics",
+          "title": "Unit Economics",
+          "difficulty": 3,
+          "prerequisites": [
+            "break-even-analysis"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "analysis"
+          ],
+          "position": 261
+        },
+        {
+          "id": "gross-margin-and-net-margin",
+          "title": "Gross Margin and Net Margin",
+          "difficulty": 2,
+          "prerequisites": [
+            "income-statement-basics"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "accounting"
+          ],
+          "position": 262
+        },
+        {
+          "id": "burn-rate-and-runway",
+          "title": "Burn Rate and Runway",
+          "difficulty": 2,
+          "prerequisites": [
+            "cash-flow-statement-basics"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "cash-flow"
+          ],
+          "position": 263
+        },
+        {
+          "id": "bootstrapped-growth-strategies",
+          "title": "Bootstrapped Growth Strategies",
+          "difficulty": 2,
+          "prerequisites": [
+            "bootstrapping-vs-external-funding"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "strategy"
+          ],
+          "position": 264
+        },
+        {
+          "id": "angel-investors",
+          "title": "Angel Investors",
+          "difficulty": 2,
+          "prerequisites": [
+            "bootstrapping-vs-external-funding"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "funding"
+          ],
+          "position": 265
+        },
+        {
+          "id": "venture-capital-basics",
+          "title": "Venture Capital Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "angel-investors"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "funding",
+            "vc"
+          ],
+          "position": 266
+        },
+        {
+          "id": "equity-vs-debt-financing",
+          "title": "Equity vs Debt Financing",
+          "difficulty": 3,
+          "prerequisites": [
+            "venture-capital-basics"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "funding"
+          ],
+          "position": 267
+        },
+        {
+          "id": "cap-tables",
+          "title": "Capitalization Tables",
+          "difficulty": 3,
+          "prerequisites": [
+            "equity-vs-debt-financing"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "vc",
+            "ownership"
+          ],
+          "position": 268
+        },
+        {
+          "id": "equity-dilution",
+          "title": "Equity Dilution",
+          "difficulty": 3,
+          "prerequisites": [
+            "cap-tables"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "vc",
+            "ownership"
+          ],
+          "position": 269
+        },
+        {
+          "id": "convertible-notes-and-safes",
+          "title": "Convertible Notes and SAFEs",
+          "difficulty": 4,
+          "prerequisites": [
+            "equity-dilution"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "vc",
+            "funding"
+          ],
+          "position": 270
+        },
+        {
+          "id": "valuation-caps-and-discounts",
+          "title": "Valuation Caps and Discounts",
+          "difficulty": 4,
+          "prerequisites": [
+            "convertible-notes-and-safes"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "vc",
+            "valuation"
+          ],
+          "position": 271
+        },
+        {
+          "id": "startup-valuation-methods",
+          "title": "Startup Valuation Methods",
+          "difficulty": 4,
+          "prerequisites": [
+            "valuation-caps-and-discounts"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "valuation"
+          ],
+          "position": 272
+        },
+        {
+          "id": "funding-rounds-overview",
+          "title": "Funding Rounds Overview (Seed to Series C)",
+          "difficulty": 3,
+          "prerequisites": [
+            "venture-capital-basics"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "vc",
+            "funding"
+          ],
+          "position": 273
+        },
+        {
+          "id": "term-sheets-basics",
+          "title": "Term Sheets Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "funding-rounds-overview"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "vc",
+            "legal"
+          ],
+          "position": 274
+        },
+        {
+          "id": "liquidation-preferences",
+          "title": "Liquidation Preferences",
+          "difficulty": 4,
+          "prerequisites": [
+            "term-sheets-basics"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "vc",
+            "legal"
+          ],
+          "position": 275
+        },
+        {
+          "id": "vesting-schedules",
+          "title": "Vesting Schedules",
+          "difficulty": 2,
+          "prerequisites": [
+            "equity-dilution"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "ownership"
+          ],
+          "position": 276
+        },
+        {
+          "id": "exit-strategies",
+          "title": "Exit Strategies",
+          "difficulty": 3,
+          "prerequisites": [
+            "funding-rounds-overview"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "strategy"
+          ],
+          "position": 277
+        },
+        {
+          "id": "mergers-and-acquisitions-basics",
+          "title": "Mergers and Acquisitions Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "exit-strategies"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "m-and-a"
+          ],
+          "position": 278
+        },
+        {
+          "id": "initial-public-offerings",
+          "title": "Initial Public Offerings",
+          "difficulty": 3,
+          "prerequisites": [
+            "exit-strategies"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "ipo"
+          ],
+          "position": 279
+        },
+        {
+          "id": "franchising-basics",
+          "title": "Franchising Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "sole-proprietorship-vs-llc-vs-corporation"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "business-models"
+          ],
+          "position": 280
+        },
+        {
+          "id": "small-business-loans",
+          "title": "Small Business Loans",
+          "difficulty": 2,
+          "prerequisites": [
+            "bootstrapping-vs-external-funding"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "funding",
+            "debt"
+          ],
+          "position": 281
+        },
+        {
+          "id": "business-credit-vs-personal-credit",
+          "title": "Business Credit vs Personal Credit",
+          "difficulty": 2,
+          "prerequisites": [
+            "small-business-loans"
+          ],
+          "tags": [
+            "entrepreneurship",
+            "credit"
+          ],
+          "position": 282
+        }
+      ]
+    },
+    {
+      "id": "advanced-investing",
+      "category": "Advanced Investing",
+      "title": "Advanced Investing and Markets",
+      "description": "Derivatives, alternative assets, advanced portfolio strategy, and market mechanics.",
+      "position": 9,
+      "difficulty": 4,
+      "concepts": [
+        {
+          "id": "derivatives-overview",
+          "title": "Derivatives Overview",
+          "difficulty": 3,
+          "prerequisites": [
+            "margin-accounts-basics"
+          ],
+          "tags": [
+            "derivatives",
+            "advanced"
+          ],
+          "position": 283
+        },
+        {
+          "id": "options-basics",
+          "title": "Options Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "derivatives-overview"
+          ],
+          "tags": [
+            "derivatives",
+            "options"
+          ],
+          "position": 284
+        },
+        {
+          "id": "calls-vs-puts",
+          "title": "Calls vs Puts",
+          "difficulty": 3,
+          "prerequisites": [
+            "options-basics"
+          ],
+          "tags": [
+            "derivatives",
+            "options"
+          ],
+          "position": 285
+        },
+        {
+          "id": "option-premiums",
+          "title": "Option Premiums",
+          "difficulty": 3,
+          "prerequisites": [
+            "calls-vs-puts"
+          ],
+          "tags": [
+            "derivatives",
+            "options"
+          ],
+          "position": 286
+        },
+        {
+          "id": "intrinsic-and-time-value-of-options",
+          "title": "Intrinsic and Time Value of Options",
+          "difficulty": 4,
+          "prerequisites": [
+            "option-premiums"
+          ],
+          "tags": [
+            "derivatives",
+            "options"
+          ],
+          "position": 287
+        },
+        {
+          "id": "option-greeks-overview",
+          "title": "Option Greeks Overview",
+          "difficulty": 4,
+          "prerequisites": [
+            "intrinsic-and-time-value-of-options"
+          ],
+          "tags": [
+            "derivatives",
+            "options"
+          ],
+          "position": 288
+        },
+        {
+          "id": "covered-calls",
+          "title": "Covered Calls",
+          "difficulty": 3,
+          "prerequisites": [
+            "calls-vs-puts"
+          ],
+          "tags": [
+            "derivatives",
+            "options",
+            "strategy"
+          ],
+          "position": 289
+        },
+        {
+          "id": "protective-puts",
+          "title": "Protective Puts",
+          "difficulty": 3,
+          "prerequisites": [
+            "calls-vs-puts"
+          ],
+          "tags": [
+            "derivatives",
+            "options",
+            "strategy"
+          ],
+          "position": 290
+        },
+        {
+          "id": "futures-contracts-basics",
+          "title": "Futures Contracts Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "derivatives-overview"
+          ],
+          "tags": [
+            "derivatives",
+            "futures"
+          ],
+          "position": 291
+        },
+        {
+          "id": "hedging-with-derivatives",
+          "title": "Hedging with Derivatives",
+          "difficulty": 4,
+          "prerequisites": [
+            "futures-contracts-basics",
+            "protective-puts"
+          ],
+          "tags": [
+            "derivatives",
+            "risk",
+            "strategy"
+          ],
+          "position": 292
+        },
+        {
+          "id": "short-selling",
+          "title": "Short Selling",
+          "difficulty": 3,
+          "prerequisites": [
+            "margin-accounts-basics"
+          ],
+          "tags": [
+            "trading",
+            "advanced"
+          ],
+          "position": 293
+        },
+        {
+          "id": "short-squeeze-dynamics",
+          "title": "Short Squeeze Dynamics",
+          "difficulty": 4,
+          "prerequisites": [
+            "short-selling"
+          ],
+          "tags": [
+            "trading",
+            "advanced"
+          ],
+          "position": 294
+        },
+        {
+          "id": "leverage-and-margin-risk",
+          "title": "Leverage and Margin Risk",
+          "difficulty": 3,
+          "prerequisites": [
+            "margin-accounts-basics"
+          ],
+          "tags": [
+            "risk",
+            "advanced"
+          ],
+          "position": 295
+        },
+        {
+          "id": "alternative-investments-overview",
+          "title": "Alternative Investments Overview",
+          "difficulty": 2,
+          "prerequisites": [
+            "real-estate-investment-trusts"
+          ],
+          "tags": [
+            "alternatives",
+            "advanced"
+          ],
+          "position": 296
+        },
+        {
+          "id": "private-equity-basics",
+          "title": "Private Equity Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "alternative-investments-overview"
+          ],
+          "tags": [
+            "alternatives",
+            "pe"
+          ],
+          "position": 297
+        },
+        {
+          "id": "leveraged-buyouts",
+          "title": "Leveraged Buyouts",
+          "difficulty": 4,
+          "prerequisites": [
+            "private-equity-basics",
+            "weighted-average-cost-of-capital"
+          ],
+          "tags": [
+            "alternatives",
+            "pe",
+            "m-and-a"
+          ],
+          "position": 298
+        },
+        {
+          "id": "hedge-funds-basics",
+          "title": "Hedge Funds Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "alternative-investments-overview"
+          ],
+          "tags": [
+            "alternatives",
+            "hedge-funds"
+          ],
+          "position": 299
+        },
+        {
+          "id": "hedge-fund-strategies-overview",
+          "title": "Hedge Fund Strategies Overview",
+          "difficulty": 4,
+          "prerequisites": [
+            "hedge-funds-basics"
+          ],
+          "tags": [
+            "alternatives",
+            "hedge-funds",
+            "strategy"
+          ],
+          "position": 300
+        },
+        {
+          "id": "commodities-investing",
+          "title": "Commodities Investing",
+          "difficulty": 2,
+          "prerequisites": [
+            "alternative-investments-overview"
+          ],
+          "tags": [
+            "alternatives",
+            "commodities"
+          ],
+          "position": 301
+        },
+        {
+          "id": "gold-as-a-hedge",
+          "title": "Gold as a Hedge",
+          "difficulty": 2,
+          "prerequisites": [
+            "commodities-investing"
+          ],
+          "tags": [
+            "alternatives",
+            "commodities",
+            "risk"
+          ],
+          "position": 302
+        },
+        {
+          "id": "cryptocurrency-basics",
+          "title": "Cryptocurrency Basics",
+          "difficulty": 2,
+          "prerequisites": [
+            "alternative-investments-overview"
+          ],
+          "tags": [
+            "crypto",
+            "alternatives"
+          ],
+          "position": 303
+        },
+        {
+          "id": "blockchain-fundamentals",
+          "title": "Blockchain Fundamentals",
+          "difficulty": 2,
+          "prerequisites": [
+            "cryptocurrency-basics"
+          ],
+          "tags": [
+            "crypto",
+            "technology"
+          ],
+          "position": 304
+        },
+        {
+          "id": "crypto-volatility-and-risk",
+          "title": "Crypto Volatility and Risk",
+          "difficulty": 3,
+          "prerequisites": [
+            "blockchain-fundamentals"
+          ],
+          "tags": [
+            "crypto",
+            "risk"
+          ],
+          "position": 305
+        },
+        {
+          "id": "factor-investing",
+          "title": "Factor Investing",
+          "difficulty": 4,
+          "prerequisites": [
+            "modern-portfolio-theory-intro"
+          ],
+          "tags": [
+            "portfolio",
+            "advanced",
+            "strategy"
+          ],
+          "position": 306
+        },
+        {
+          "id": "value-vs-growth-investing",
+          "title": "Value vs Growth Investing",
+          "difficulty": 3,
+          "prerequisites": [
+            "factor-investing"
+          ],
+          "tags": [
+            "strategy",
+            "stocks"
+          ],
+          "position": 307
+        },
+        {
+          "id": "momentum-investing",
+          "title": "Momentum Investing",
+          "difficulty": 3,
+          "prerequisites": [
+            "factor-investing"
+          ],
+          "tags": [
+            "strategy",
+            "stocks"
+          ],
+          "position": 308
+        },
+        {
+          "id": "smart-beta-strategies",
+          "title": "Smart Beta Strategies",
+          "difficulty": 4,
+          "prerequisites": [
+            "factor-investing"
+          ],
+          "tags": [
+            "portfolio",
+            "advanced"
+          ],
+          "position": 309
+        },
+        {
+          "id": "portfolio-optimization",
+          "title": "Portfolio Optimization",
+          "difficulty": 4,
+          "prerequisites": [
+            "smart-beta-strategies",
+            "correlation-basics"
+          ],
+          "tags": [
+            "portfolio",
+            "advanced",
+            "modeling"
+          ],
+          "position": 310
+        },
+        {
+          "id": "tax-loss-harvesting",
+          "title": "Tax-Loss Harvesting",
+          "difficulty": 3,
+          "prerequisites": [
+            "short-term-vs-long-term-capital-gains"
+          ],
+          "tags": [
+            "taxes",
+            "strategy",
+            "advanced"
+          ],
+          "position": 311
+        },
+        {
+          "id": "sequence-of-returns-risk",
+          "title": "Sequence of Returns Risk",
+          "difficulty": 4,
+          "prerequisites": [
+            "portfolio-optimization"
+          ],
+          "tags": [
+            "risk",
+            "retirement",
+            "advanced"
+          ],
+          "position": 312
+        },
+        {
+          "id": "annuities-basics",
+          "title": "Annuities Basics",
+          "difficulty": 3,
+          "prerequisites": [
+            "sequence-of-returns-risk"
+          ],
+          "tags": [
+            "retirement",
+            "insurance",
+            "advanced"
+          ],
+          "position": 313
+        },
+        {
+          "id": "structured-products-overview",
+          "title": "Structured Products Overview",
+          "difficulty": 4,
+          "prerequisites": [
+            "option-greeks-overview"
+          ],
+          "tags": [
+            "derivatives",
+            "advanced"
+          ],
+          "position": 314
+        },
+        {
+          "id": "algorithmic-and-quant-trading-overview",
+          "title": "Algorithmic and Quant Trading Overview",
+          "difficulty": 4,
+          "prerequisites": [
+            "factor-investing"
+          ],
+          "tags": [
+            "trading",
+            "advanced",
+            "technology"
+          ],
+          "position": 315
+        },
+        {
+          "id": "market-microstructure",
+          "title": "Market Microstructure",
+          "difficulty": 4,
+          "prerequisites": [
+            "market-makers"
+          ],
+          "tags": [
+            "markets",
+            "advanced"
+          ],
+          "position": 316
+        },
+        {
+          "id": "systemic-risk-and-contagion",
+          "title": "Systemic Risk and Contagion",
+          "difficulty": 4,
+          "prerequisites": [
+            "leverage-and-margin-risk",
+            "hedge-fund-strategies-overview"
+          ],
+          "tags": [
+            "risk",
+            "advanced",
+            "economics"
+          ],
+          "position": 317
+        },
+        {
+          "id": "behavioral-portfolio-management",
+          "title": "Behavioral Portfolio Management",
+          "difficulty": 4,
+          "prerequisites": [
+            "herd-behavior",
+            "portfolio-optimization"
+          ],
+          "tags": [
+            "behavioral",
+            "portfolio",
+            "advanced"
+          ],
+          "position": 318
+        }
+      ]
+    }
+  ]
+}
