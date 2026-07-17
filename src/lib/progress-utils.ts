@@ -29,7 +29,7 @@ export function getLessonState(
 }
 
 export function emptyProgress(): Progress {
-  return { xp: 0, streak: 0, hearts: 5, completedLessons: [] };
+  return { xp: 0, streak: 0, hearts: 10, completedLessons: [] };
 }
 
 export function todayKey() {

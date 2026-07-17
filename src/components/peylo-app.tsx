@@ -76,6 +76,7 @@ import {
   saveLessonComplete,
   saveLessonReview,
   signOut,
+  spendHeart,
 } from "@/lib/user-data";
 
 type Tab = "learn" | "friends" | "quests" | "achievements" | "profile";
@@ -157,7 +158,7 @@ export function PeyloApp({ userId, profile, onProfileUpdate }: PeyloAppProps) {
   const [progress, setProgress] = useState<Progress>({
     xp: 0,
     streak: 0,
-    hearts: 5,
+    hearts: 10,
     completedLessons: [],
   });
   const [dailyQuests, setDailyQuests] = useState<DailyQuest[]>([]);
@@ -175,6 +176,7 @@ export function PeyloApp({ userId, profile, onProfileUpdate }: PeyloAppProps) {
     profile: 0,
   });
   const [menuOpen, setMenuOpen] = useState(false);
+  const [heartNotice, setHeartNotice] = useState(false);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
@@ -257,6 +259,19 @@ export function PeyloApp({ userId, profile, onProfileUpdate }: PeyloAppProps) {
   }, [userId, profile]);
 
   useEffect(() => {
+    const interval = window.setInterval(() => {
+      void loadProgress(userId).then(setProgress);
+    }, 60_000);
+    return () => window.clearInterval(interval);
+  }, [userId]);
+
+  useEffect(() => {
+    if (!heartNotice) return;
+    const timeout = window.setTimeout(() => setHeartNotice(false), 4_000);
+    return () => window.clearTimeout(timeout);
+  }, [heartNotice]);
+
+  useEffect(() => {
     if (!activeLesson) return;
 
     const previousOverflow = document.body.style.overflow;
@@ -332,6 +347,10 @@ export function PeyloApp({ userId, profile, onProfileUpdate }: PeyloAppProps) {
 
   function startLesson(lesson: Lesson) {
     setMenuOpen(false);
+    if (progress.hearts <= 0) {
+      setHeartNotice(true);
+      return;
+    }
     setActiveLesson(lesson);
   }
 
@@ -441,7 +460,11 @@ export function PeyloApp({ userId, profile, onProfileUpdate }: PeyloAppProps) {
             key={`lesson-${activeLesson.id}`}
             lesson={activeLesson}
             userId={userId}
+            startingHearts={progress.hearts}
             soundEnabled={soundEnabled}
+            onHeartsChange={(hearts) =>
+              setProgress((current) => ({ ...current, hearts }))
+            }
             onClose={() => setActiveLesson(null)}
             onComplete={(outcome) => {
               const completedLesson = activeLesson;
@@ -460,6 +483,11 @@ export function PeyloApp({ userId, profile, onProfileUpdate }: PeyloAppProps) {
             }}
             onClose={() => setMenuOpen(false)}
           />
+        )}
+        {heartNotice && !lessonModalOpen && (
+          <div className="fixed left-1/2 top-5 z-[80] -translate-x-1/2 rounded-2xl border-2 border-[var(--red-stroke)] bg-[var(--surface)] px-5 py-3 text-center text-sm font-extrabold text-[var(--error)] shadow-[0_5px_0_var(--red-shadow)]">
+            No hearts left. One heart returns every 10 minutes.
+          </div>
         )}
       </>
     </main>
@@ -558,7 +586,7 @@ function TopMobileBar({
           <Flame size={22} fill="currentColor" /> {progress.streak}
         </span>
         <span className="flex items-center gap-1.5 text-[var(--error)]">
-          <Heart size={21} fill="currentColor" /> &infin;
+          <Heart size={21} fill="currentColor" /> {progress.hearts}
         </span>
         <span className="flex items-center gap-1.5 text-[var(--secondary)]">
           <Zap size={22} fill="currentColor" /> {progress.xp}
@@ -671,7 +699,7 @@ function RightRail({
     <aside className="fixed bottom-6 right-6 top-6 hidden w-[330px] overflow-y-auto rounded-[24px] bg-[var(--background)] px-5 py-6 xl:block">
       <div className="flex justify-between rounded-[22px] border-2 border-[var(--amber-stroke)] bg-[var(--surface)] px-4 py-3 shadow-[0_5px_0_var(--amber-shadow)]">
         <StatMini icon={Flame} value={progress.streak} color="#E5C07B" />
-        <StatMini icon={Heart} value="∞" color="#E06C75" />
+        <StatMini icon={Heart} value={progress.hearts} color="#E06C75" />
         <StatMini icon={Zap} value={progress.xp} color="#61AFEF" />
       </div>
       <div className="app-card mt-5 overflow-hidden p-5">
@@ -1638,14 +1666,18 @@ function answerTextSize(answer: string) {
 function LessonRunner({
   lesson,
   userId,
+  startingHearts,
   soundEnabled,
   onClose,
+  onHeartsChange,
   onComplete,
 }: {
   lesson: Lesson;
   userId: string;
+  startingHearts: number;
   soundEnabled: boolean;
   onClose: () => void;
+  onHeartsChange: (hearts: number) => void;
   onComplete: (outcome: LessonOutcome) => void;
 }) {
   const [questions, setQuestions] = useState<StoredQuestion[]>([]);
@@ -1658,6 +1690,11 @@ function LessonRunner({
   const [calculatorOpen, setCalculatorOpen] = useState(false);
   const [usedCalculator, setUsedCalculator] = useState(false);
   const [questionStartedAt, setQuestionStartedAt] = useState(0);
+  const [currentHearts, setCurrentHearts] = useState(startingHearts);
+  const [heartsLost, setHeartsLost] = useState(0);
+  const [outOfHearts, setOutOfHearts] = useState(false);
+  const [savingAnswer, setSavingAnswer] = useState(false);
+  const [answerError, setAnswerError] = useState("");
 
   useEffect(() => {
     let active = true;
@@ -1694,6 +1731,18 @@ function LessonRunner({
   const score = scoreResults(results);
 
   async function continueLesson() {
+    if (outOfHearts && checked) {
+      onComplete({
+        score: 0,
+        results,
+        missedQuestionIds: results
+          .filter((result) => !result.correct)
+          .map((result) => result.questionId),
+        heartsLost,
+        usedCalculator,
+      });
+      return;
+    }
     if (finished) {
       onComplete({
         score,
@@ -1701,7 +1750,7 @@ function LessonRunner({
         missedQuestionIds: results
           .filter((result) => !result.correct)
           .map((result) => result.questionId),
-        heartsLost: 0,
+        heartsLost,
         usedCalculator,
       });
       return;
@@ -1709,10 +1758,26 @@ function LessonRunner({
     if (!question) return;
     if (!checked) {
       if (selected === null) return;
-      setChecked(true);
+      setAnswerError("");
       if (soundEnabled) {
         playAnswerSound(correct);
       }
+      if (!correct) {
+        setSavingAnswer(true);
+        try {
+          const nextHearts = await spendHeart(userId);
+          setCurrentHearts(nextHearts.current_hearts);
+          onHeartsChange(nextHearts.current_hearts);
+          setHeartsLost((value) => value + 1);
+          if (nextHearts.current_hearts <= 0) setOutOfHearts(true);
+        } catch {
+          setAnswerError("We couldn't update your hearts. Please try again.");
+          setSavingAnswer(false);
+          return;
+        }
+        setSavingAnswer(false);
+      }
+      setChecked(true);
       const nextResult: QuestionResult = {
         questionId: question.id,
         lessonId: question.lesson_id,
@@ -1756,7 +1821,7 @@ function LessonRunner({
         </div>
         <span className="flex items-center gap-1.5 font-extrabold text-[var(--error)]">
           <Heart size={22} fill="currentColor" />
-          <span>&infin;</span>
+          <span>{currentHearts}</span>
         </span>
       </header>
 
@@ -1836,9 +1901,17 @@ function LessonRunner({
                   <p className="mt-1 text-sm leading-5 text-[var(--text-primary)]">
                     {question.explanation}
                   </p>
+                  {outOfHearts && (
+                    <p className="mt-3 text-sm font-extrabold text-[var(--error)]">
+                      You&apos;re out of hearts. One heart returns every 10 minutes.
+                    </p>
+                  )}
                 </motion.div>
               )}
             </AnimatePresence>
+            {answerError && (
+              <p className="mt-4 text-sm font-bold text-[var(--error)]">{answerError}</p>
+            )}
           </>
         ) : (
           <CompletionScreen
@@ -1865,11 +1938,20 @@ function LessonRunner({
             </button>
           )}
           <button
-            disabled={loadingQuestions || Boolean(loadError) || (!finished && selected === null)}
+            disabled={
+              loadingQuestions ||
+              savingAnswer ||
+              Boolean(loadError) ||
+              (!finished && selected === null)
+            }
             onClick={() => void continueLesson()}
             className="raised-button focus-ring w-full bg-[var(--primary)] px-8 py-3.5 text-sm text-white [border-bottom-color:var(--primary-dark)] disabled:cursor-not-allowed disabled:bg-[var(--surface-elevated)] disabled:text-[var(--text-secondary)] disabled:[border-bottom-color:var(--button-shadow)] sm:w-auto"
           >
-            {finished
+            {savingAnswer
+              ? "Saving..."
+              : outOfHearts && checked
+                ? "Leave lesson"
+                : finished
               ? score >= PASSING_ACCURACY
                 ? "Claim XP"
                 : "Try again"

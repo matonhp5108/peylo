@@ -21,6 +21,7 @@ grant all privileges on public.units, public.concepts, public.lessons,
   public.friendships, public.profiles to service_role;
 
 grant execute on function public.regenerate_hearts(uuid) to authenticated;
+grant execute on function public.spend_hearts(uuid, integer) to authenticated;
 grant execute on function public.complete_recovery_review(uuid) to authenticated;
 
 insert into public.profiles (id, display_name, avatar_url)

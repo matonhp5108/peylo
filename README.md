@@ -89,8 +89,9 @@ The browser never calls an AI provider. It only reads questions whose
 
 ## Free access
 
-Peylo has no paid tier. Every account receives unlimited lesson attempts,
-double XP rewards, a two-day streak grace period, and access to unit-start skips.
+Peylo has no paid tier. Every account receives double XP rewards, a two-day
+streak grace period, and access to unit-start skips. Learners have up to 10
+hearts; wrong answers cost one heart, and one heart regenerates every 10 minutes.
 No payment provider or billing configuration is required.
 
 ## Quality checks

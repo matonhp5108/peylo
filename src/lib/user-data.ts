@@ -188,7 +188,7 @@ export async function loadProgress(userId: string): Promise<Progress> {
           2,
         )
       : 0,
-    hearts: (heartsResult.data as UserHearts | null)?.current_hearts ?? 5,
+    hearts: (heartsResult.data as UserHearts | null)?.current_hearts ?? 10,
     completedLessons,
   };
 }
@@ -197,12 +197,30 @@ export async function loadHearts(userId: string): Promise<UserHearts> {
   const supabase = getSupabaseBrowserClient();
   const fallback = {
     user_id: userId,
-    current_hearts: 5,
-    max_hearts: 5,
+    current_hearts: 10,
+    max_hearts: 10,
     last_regeneration_at: new Date().toISOString(),
   };
   if (!supabase) return fallback;
   const { data } = await supabase.rpc("regenerate_hearts", { p_user_id: userId });
+  return (data as UserHearts | null) ?? fallback;
+}
+
+export async function spendHeart(userId: string): Promise<UserHearts> {
+  const supabase = getSupabaseBrowserClient();
+  const fallback = {
+    user_id: userId,
+    current_hearts: 0,
+    max_hearts: 10,
+    last_regeneration_at: new Date().toISOString(),
+  };
+  if (!supabase) return fallback;
+
+  const { data, error } = await supabase.rpc("spend_hearts", {
+    p_user_id: userId,
+    p_amount: 1,
+  });
+  if (error) throw error;
   return (data as UserHearts | null) ?? fallback;
 }
 
