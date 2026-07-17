@@ -12,6 +12,14 @@ npm run dev
 
 Sign-in requires Supabase credentials. Without them, the landing page displays but authentication is disabled.
 
+## Maintenance mode
+
+The recovery page is enabled by default while the Supabase project is
+unavailable. Keep `NEXT_PUBLIC_MAINTENANCE_MODE=true` in local and deployment
+environments. Once Supabase is recovered, set it to `false` and redeploy to
+restore the full app. Dark mode is the default for new visitors; users can still
+select light mode after the app is restored.
+
 ## Supabase setup
 
 Recover the existing project before creating a replacement so its user and

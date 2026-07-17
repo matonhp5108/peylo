@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport = {
-  themeColor: "#4f8a32",
+  themeColor: "#282c34",
   viewportFit: "cover",
 };
 
@@ -29,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="h-full antialiased">
+    <html lang="en" data-theme="dark" className="h-full antialiased">
       <body className="min-h-full">{children}</body>
       <Analytics />
     </html>

@@ -179,7 +179,7 @@ export function PeyloApp({ userId, profile, onProfileUpdate }: PeyloAppProps) {
 
   useEffect(() => {
     const savedTheme = window.localStorage.getItem("peylo-theme");
-    const nextTheme: Theme = savedTheme === "dark" ? "dark" : "light";
+    const nextTheme: Theme = savedTheme === "light" ? "light" : "dark";
     const nextSoundEnabled =
       window.localStorage.getItem("peylo-sound-enabled") !== "false";
     document.documentElement.dataset.theme = nextTheme;
