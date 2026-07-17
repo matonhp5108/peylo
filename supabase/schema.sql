@@ -214,76 +214,6 @@ create table public.friendships (
   check (requester_id != addressee_id)
 );
 
-create table public.affiliate_invitations (
-  id uuid primary key default uuid_generate_v4(),
-  user_id uuid not null references public.profiles(id) on delete cascade,
-  eligible_date date not null default current_date,
-  selected boolean not null,
-  shown_at timestamptz,
-  created_at timestamptz not null default now(),
-  unique(user_id)
-);
-
-create table public.affiliate_accounts (
-  id uuid primary key default uuid_generate_v4(),
-  user_id uuid not null unique references public.profiles(id) on delete cascade,
-  code text not null unique check (code ~ '^[A-Z0-9-]{6,32}$'),
-  full_name text not null,
-  payout_email text not null,
-  promotion_details text not null,
-  status text not null default 'active' check (status in ('active', 'paused', 'closed')),
-  stripe_connect_account_id text unique,
-  connect_status text not null default 'pending'
-    check (connect_status in ('pending', 'active', 'restricted')),
-  lifetime_earnings_cents integer not null default 0 check (lifetime_earnings_cents >= 0),
-  created_at timestamptz not null default now(),
-  updated_at timestamptz not null default now()
-);
-
-create table public.affiliate_referrals (
-  id uuid primary key default uuid_generate_v4(),
-  affiliate_account_id uuid not null references public.affiliate_accounts(id),
-  subscriber_user_id uuid not null unique references public.profiles(id) on delete cascade,
-  stripe_subscription_id text not null unique,
-  status text not null default 'active' check (status in ('active', 'cancelled')),
-  created_at timestamptz not null default now()
-);
-
-create table public.affiliate_commissions (
-  id uuid primary key default uuid_generate_v4(),
-  referral_id uuid not null references public.affiliate_referrals(id),
-  stripe_invoice_id text not null unique,
-  stripe_transfer_id text unique,
-  transfer_error text,
-  amount_cents integer not null default 100 check (amount_cents = 100),
-  currency text not null default 'cad' check (currency = 'cad'),
-  status text not null default 'pending' check (status in ('pending', 'transferred', 'paid', 'void')),
-  earned_at timestamptz not null default now(),
-  paid_at timestamptz
-);
-
-create or replace function public.increment_affiliate_earnings()
-returns trigger
-language plpgsql
-security definer set search_path = ''
-as $$
-begin
-  update public.affiliate_accounts
-  set lifetime_earnings_cents = lifetime_earnings_cents + new.amount_cents,
-      updated_at = now()
-  where id = (
-    select affiliate_account_id
-    from public.affiliate_referrals
-    where id = new.referral_id
-  );
-  return new;
-end;
-$$;
-
-create trigger on_affiliate_commission_created
-  after insert on public.affiliate_commissions
-  for each row execute procedure public.increment_affiliate_earnings();
-
 alter table public.profiles enable row level security;
 alter table public.units enable row level security;
 alter table public.concepts enable row level security;
@@ -300,10 +230,6 @@ alter table public.lesson_progress enable row level security;
 alter table public.user_achievements enable row level security;
 alter table public.daily_activity enable row level security;
 alter table public.friendships enable row level security;
-alter table public.affiliate_invitations enable row level security;
-alter table public.affiliate_accounts enable row level security;
-alter table public.affiliate_referrals enable row level security;
-alter table public.affiliate_commissions enable row level security;
 
 grant usage on schema public to authenticated, service_role;
 grant select on public.units, public.concepts, public.lessons, public.questions,
@@ -326,8 +252,6 @@ grant all privileges on public.units, public.concepts, public.lessons,
   public.lesson_reviews, public.question_history, public.lesson_progress,
   public.achievements, public.user_achievements, public.daily_activity,
   public.friendships, public.profiles to service_role;
-grant all privileges on public.affiliate_invitations, public.affiliate_accounts,
-  public.affiliate_referrals, public.affiliate_commissions to service_role;
 
 create policy "Users can view their profile" on public.profiles
   for select using (auth.uid() = id);
